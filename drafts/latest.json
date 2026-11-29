@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-11-28T14:39",
-  "fetched_utc": "2026-11-28T08:54:24.645Z",
+  "fetched_npt": "2026-11-29T14:30",
+  "fetched_utc": "2026-11-29T08:45:49.154Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -53,14 +53,13 @@
         131341,
         136794,
         139022,
-        142008,
         14789,
         45353,
         58456
       ]
     },
     "paths": {
-      "north": 129,
+      "north": 130,
       "south": 233,
       "other": 0,
       "unique": [
@@ -165,15 +164,6 @@
         },
         {
           "hops": [
-            12779,
-            23764,
-            23752
-          ],
-          "n": 3,
-          "klass": "north"
-        },
-        {
-          "hops": [
             48185,
             9498,
             23752
@@ -207,11 +197,21 @@
           ],
           "n": 3,
           "klass": "south"
+        },
+        {
+          "hops": [
+            34019,
+            3303,
+            6453,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
         }
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-11-28T08:54:19.330000"
+    "latestPathTime": "2026-11-29T08:45:45.910000"
   },
   "news": [
     {
@@ -222,9 +222,9 @@
       "ok": true,
       "items": [
         {
-          "title": "Insurance payouts complicated as vehicles damaged in Bhotekoshi floods remain missing",
-          "link": "https://english.onlinekhabar.com/insurance-payouts-complicated-as-vehicles-damaged-in-bhotekoshi-floods-remain-missing.html",
-          "pubDate": "Fri, 27 Nov 2026 09:47:03 +0000"
+          "title": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
+          "link": "https://english.onlinekhabar.com/minister-shrestha-inspects-flood-hit-areas-in-myagdi-and-parbat.html",
+          "pubDate": "Sun, 29 Nov 2026 07:19:39 +0000"
         }
       ]
     },
@@ -236,9 +236,9 @@
       "ok": true,
       "items": [
         {
-          "title": "बाढीबाट बस्ती जोगाउन बिरुवा रोपियो, अहिले त्यही वन बन्दैछ समृद्धिको आधार",
-          "link": "https://www.onlinekhabar.com/2026/11/2066324/saplings-were-planted-to-protect-settlements-from-floods-and-now-that-forest-is-becoming-the-basis-for-prosperity",
-          "pubDate": "Fri, 27 Nov 2026 15:47:45 +0000"
+          "title": "रसुवा बाढी : उत्तरगया वडा नम्बर १ पुग्दा मैले जे देखें र भोगें",
+          "link": "https://www.onlinekhabar.com/2026/11/2067097/rasuwa-flood-what-i-saw-and-experienced-when-i-reached-uttargaya-ward-no-1",
+          "pubDate": "Sun, 29 Nov 2026 04:45:34 +0000"
         }
       ]
     },
@@ -248,7 +248,13 @@
       "url": "https://risingnepaldaily.com/rss",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
+          "link": "https://risingnepaldaily.com/news/89156",
+          "pubDate": "Sun, 29 Nov 2026 12:27:13 +0545"
+        }
+      ]
     },
     {
       "id": "kathmandu-post",
@@ -258,23 +264,13 @@
       "ok": true,
       "items": [
         {
-          "title": "Bhotekoshi flood victims may get up to Rs800,000 for new homes",
-          "link": "https://kathmandupost.com/national/2026/11/27/bhotekoshi-flood-victims-may-get-up-to-rs800-000-for-new-homes",
+          "title": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road",
+          "link": "https://kathmandupost.com/national/2026/11/29/three-months-after-bhotekoshi-flood-rasuwa-remains-cut-off-by-road",
           "pubDate": ""
         },
         {
-          "title": "Where the August floods began",
-          "link": "https://kathmandupost.com/visual-stories/2026/11/27/photos-where-the-august-floods-began",
-          "pubDate": ""
-        },
-        {
-          "title": "Telecom regulator and operators face minister’s ire over poor service",
-          "link": "https://kathmandupost.com/money/2026/11/27/telecom-regulator-and-operators-face-minister-s-ire-over-poor-service",
-          "pubDate": ""
-        },
-        {
-          "title": "Three months on, flood survivors still await government response",
-          "link": "https://kathmandupost.com/national/2026/11/27/three-months-on-flood-survivors-still-await-government-response",
+          "title": "On Langtang Lirung, locating the source of Nepal’s Bhotekoshi disaster",
+          "link": "https://kathmandupost.com/climate-environment/2026/11/29/on-langtang-lirung-locating-the-source-of-nepal-s-bhotekoshi-disaster",
           "pubDate": ""
         }
       ]
@@ -285,7 +281,13 @@
       "url": "https://www.ratopati.com/feed",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "बाढी प्रभावित पशु चौपायाको उपचार र व्यवस्थापनमा जुट्यो एफएओ, विदुरमा निःशुल्क पशु स्वास्थ्य शिविर",
+          "link": "https://www.ratopati.com/story/608325/fao-joins-hands-in-treatment-and-management-of-flood-affected-livestock-organizes-free-animal-health-camp-in-bidur",
+          "pubDate": "Sun, 29 Nov 2026 07:05:18 +0000"
+        }
+      ]
     },
     {
       "id": "gnews-en",
@@ -310,6 +312,11 @@
           "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
         },
         {
+          "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1h4Y2ppQ2x1Z1lUbmVOMUVJZC1xOTlLWGJQWUdma1dtMU9TYTJfYVB2UmgxcTg4MVYtaTAtRzRBazdSeUZNeDk1M1VZWWEtb3psQldDb2cyUXRKdEp2UVBCMFlxTkFPZ2Rha2ZsVVctaGdJaHBUZlFhaXg3NHR2WGFwWVdGRWZsTlFPb3k2UkVVTm1yRl94U2ZSMTlMU1FVN3pfUlRTN2RMMUdweTM4UQ?oc=5",
+          "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
+        },
+        {
           "title": "Nepal Telecom Services Disrupted by Flood Damage in Rasuwa and Nuwakot - Ratopati",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaS0zX3pVb25uRXFCTzZ0YTA3NTk3UkNzZHB6UnAyMVdob01hUElsMzVvc2llbzlsOG9OTzM5Z2VFTk42bzlFTzkyWTVhWHVDOW12bUJ2WTdLOGFKUjgwRWRNbm45eDJtMmFQY19aT3V6N2xYcmJFSERWTFZMbW15LTUzdDNGU0toYkNrb2hIVWdwRGhlR2tLZWxtMEs4aEozcVBNTG90MHBnS19Fd0gydjE3aHVfVG5HVXE5Y1FPNXQ?oc=5",
           "pubDate": "Wed, 26 Aug 2026 06:16:07 GMT"
@@ -320,14 +327,14 @@
           "pubDate": "Mon, 21 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1h4Y2ppQ2x1Z1lUbmVOMUVJZC1xOTlLWGJQWUdma1dtMU9TYTJfYVB2UmgxcTg4MVYtaTAtRzRBazdSeUZNeDk1M1VZWWEtb3psQldDb2cyUXRKdEp2UVBCMFlxTkFPZ2Rha2ZsVVctaGdJaHBUZlFhaXg3NHR2WGFwWVdGRWZsTlFPb3k2UkVVTm1yRl94U2ZSMTlMU1FVN3pfUlRTN2RMMUdweTM4UQ?oc=5",
-          "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
+          "title": "Mobile services restored in flood-affected areas - The Rising Nepal",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13ckNCOGRZdmJ4a0NVakxoQVhULUVvelN6S1lBZDd4MWpRSGhscHIxSDZ6RE51dnZpUC1DeThMSWx3X2tWajh4ZGlUWHB1cm5h?oc=5",
+          "pubDate": "Sat, 29 Aug 2026 00:40:00 GMT"
         },
         {
-          "title": "NTC provides free telephone, SMS and internet service in flood-hit areas - The Rising Nepal",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56LUplMEYyaVNVNWxIZnR3RVc2a282WGZDcEpQejRhS1o2V0h2S0x5d0FGVVp5REl0Mzd1cmVzNFNCekt2ektsdGktb0xrZ1B3?oc=5",
-          "pubDate": "Wed, 26 Aug 2026 08:13:12 GMT"
+          "title": "87 telecom towers disrupted in Rasuwa, Nuwakot and Dhading after flood - OnlineKhabar English News",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tUTIxNEpwTF9VRmctbjdyS1I0SzBCNjZnMmNiNFhlMHo3T3dUUFVVNUhLenhWTUZIcXNfdkd0NEVid2pHRlE5T1FITVdrWURDYVZ5UGhYdmNBWk01VERpSlJFNTktVHRhYUR4cmtsc01RVTJjTnZ3cQ?oc=5",
+          "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom Extends Free Service by Three Days in the Bhotekoshi Flood-Affected Area - Ekantipur",
@@ -345,19 +352,16 @@
           "pubDate": "Sun, 30 Aug 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom Installs Solar System for Timure Telephone Tower - Ratopati",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNk1xWDExLUVyeU9kQTVKNFNsSGpqSFd6SW9wUl9yOGhTYUlndDFqVXpjSVIzWlhRUExtcDlWOTNxM1N5NVl3cEZxU0dNam5nd2J1bTRxb3IzdVZUUjJOaXRQZFYzVkJHbU5lY3AxeW94UXZmLUtFTjN6M1RsclBESGpFbnY1ZzVtQmg1OFpZT2hySy1O?oc=5",
-          "pubDate": "Mon, 28 Sep 2026 10:59:06 GMT"
-        },
-        {
-          "title": "Nepal Telecom, Ncell restoring services in flood-hit areas - The Rising Nepal",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1keTl2RkhJcERRcFNsbjBjRTBSeU54QnZPQVZEX3d1ZnRWMWFVcHBPb0sxSGVORjM0TF96bEpjRXhoTUxGVzdGaDc3ejhnX05s?oc=5",
-          "pubDate": "Thu, 10 Sep 2026 00:46:10 GMT"
+          "title": "NTC provides free telephone, SMS and internet service in flood-hit areas - The Rising Nepal",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56LUplMEYyaVNVNWxIZnR3RVc2a282WGZDcEpQejRhS1o2V0h2S0x5d0FGVVp5REl0Mzd1cmVzNFNCekt2ektsdGktb0xrZ1B3?oc=5",
+          "pubDate": "Wed, 26 Aug 2026 08:13:12 GMT"
         }
       ]
     }
   ],
-  "issues": [],
+  "issues": {
+    "error": "403 https://api.github.com/repos/ashiskharel/NetGalchiRasuwagadi/issues?labels=field-report&state=open&per_page=20"
+  },
   "suggestions": [
     "Northern CTGNet (AS23764) is **visible in RIS**. Keep the northern-transit chip as degraded/unknown until a named NTC source says the Galchhi–Rasuwagadhi fiber is repaired. Do **not** mark fiber `up` from BGP.",
     "Southern India transits (Airtel/Tata) still appear. National internet is likely still on those paths.",
