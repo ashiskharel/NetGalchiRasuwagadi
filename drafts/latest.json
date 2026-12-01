@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-11-30T15:36",
-  "fetched_utc": "2026-11-30T09:51:37.641Z",
+  "fetched_npt": "2026-12-01T23:08",
+  "fetched_utc": "2026-12-01T17:23:16.517Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -59,8 +59,8 @@
       ]
     },
     "paths": {
-      "north": 129,
-      "south": 234,
+      "north": 131,
+      "south": 231,
       "other": 0,
       "unique": [
         {
@@ -164,6 +164,15 @@
         },
         {
           "hops": [
+            12779,
+            23764,
+            23752
+          ],
+          "n": 3,
+          "klass": "north"
+        },
+        {
+          "hops": [
             48185,
             9498,
             23752
@@ -191,15 +200,6 @@
         },
         {
           "hops": [
-            35280,
-            6453,
-            23752
-          ],
-          "n": 3,
-          "klass": "south"
-        },
-        {
-          "hops": [
             34019,
             3303,
             6453,
@@ -211,7 +211,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-11-30T09:51:21.990000"
+    "latestPathTime": "2026-12-01T17:23:14.990000"
   },
   "news": [
     {
@@ -222,19 +222,9 @@
       "ok": true,
       "items": [
         {
-          "title": "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
-          "link": "https://english.onlinekhabar.com/ban-new-construction-rasuwa-flood-areas.html",
-          "pubDate": "Mon, 30 Nov 2026 09:15:36 +0000"
-        },
-        {
-          "title": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
-          "link": "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html",
-          "pubDate": "Mon, 30 Nov 2026 09:11:22 +0000"
-        },
-        {
-          "title": "Fees waived for copies of Class 10 marksheets for Bhotekoshi flood-affected students",
-          "link": "https://english.onlinekhabar.com/fees-waived-class-10-marksheets.html",
-          "pubDate": "Mon, 30 Nov 2026 07:43:57 +0000"
+          "title": "Nepal receives 1.12 million tourists in 11 months despite floods",
+          "link": "https://english.onlinekhabar.com/nepal-receives-1-12-million-tourists.html",
+          "pubDate": "Tue, 01 Dec 2026 10:11:57 +0000"
         }
       ]
     },
@@ -244,33 +234,7 @@
       "url": "https://www.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "रसुवा-भोटेकोशी बाढी प्रभावित क्षेत्रमा तत्काल नयाँ संरचना बनाउन निषेध गरिने",
-          "link": "https://www.onlinekhabar.com/2026/11/2067954/construction-of-new-structures-in-the-rasuwa-bhotekoshi-flood-affected-areas-will-be-immediately-prohibited",
-          "pubDate": "Mon, 30 Nov 2026 09:01:35 +0000"
-        },
-        {
-          "title": "रसुवा-भोटेकोशी बाढी : क्षतिग्रस्त घर पुनर्निर्माणमा ८ लाखसम्म अनुदान, २५ लाखसम्म ऋण",
-          "link": "https://www.onlinekhabar.com/2026/11/2067933/rasuwa-bhotekoshi-flood-grant-of-up-to-8-lakhs-loan-of-up-to-2-5-lakhs-for-reconstruction-of-damaged-houses",
-          "pubDate": "Mon, 30 Nov 2026 08:47:31 +0000"
-        },
-        {
-          "title": "रसुवा-भोटेकोशी बाढी प्रभावित क्षेत्रका व्यवसाय पुनर्स्थापनामा १ करोडसम्म थप कर्जा दिइने",
-          "link": "https://www.onlinekhabar.com/2026/11/2067918/additional-loans-of-up-to-10-million-will-be-provided-for-the-rehabilitation-of-businesses-in-the-flood-affected-areas-of-rasuwa-bhotekoshi",
-          "pubDate": "Mon, 30 Nov 2026 08:32:10 +0000"
-        },
-        {
-          "title": "भोटेकोशी बाढी प्रभावित क्षेत्रका बासिन्दा बगर र आश्रयस्थलमै",
-          "link": "https://www.onlinekhabar.com/2026/11/2067914/residents-of-bhotekoshi-flood-affected-areas-in-mudslides-and-shelters",
-          "pubDate": "Mon, 30 Nov 2026 08:19:40 +0000"
-        },
-        {
-          "title": "भोटेकोशी बाढी प्रभावित विद्यार्थीलाई १० कक्षाको मार्कसिटको प्रतिलिपि निकाल्दा लाग्ने शुल्क छुट",
-          "link": "https://www.onlinekhabar.com/2026/11/2067878/fees-for-copying-10th-grade-marksheets-for-bhotekoshi-flood-affected-students-waived",
-          "pubDate": "Mon, 30 Nov 2026 07:33:03 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "rising-nepal",
@@ -288,18 +252,13 @@
       "ok": true,
       "items": [
         {
-          "title": "Britain’s ambassador on festivals, floods and foreign investment",
-          "link": "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment",
+          "title": "Government offers interest subsidies to Bhotekoshi flood-hit borrowers",
+          "link": "https://kathmandupost.com/money/2026/11/30/government-offers-interest-subsidies-to-bhotekoshi-flood-hit-borrowers",
           "pubDate": ""
         },
         {
-          "title": "Despite floods, Nepal exported electricity worth Rs20.48 billion in four months",
-          "link": "https://kathmandupost.com/money/2026/11/29/despite-floods-nepal-exported-electricity-worth-rs20-48-billion-in-four-months",
-          "pubDate": ""
-        },
-        {
-          "title": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road",
-          "link": "https://kathmandupost.com/national/2026/11/29/three-months-after-bhotekoshi-flood-rasuwa-remains-cut-off-by-road",
+          "title": "Former Nepal Telecom chief Paudel faces fresh corruption charges",
+          "link": "https://kathmandupost.com/national/2026/11/30/former-nepal-telecom-chief-faces-fresh-corruption-charges",
           "pubDate": ""
         }
       ]
@@ -325,14 +284,14 @@
           "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom contributes Rs 100 million to PM Natural Disaster Relief Fund - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnp0bzdfRURUa2toTEFXNENwb3ZWVHBjUlp4UHQySE0yOWM1ZW83Vl82Rm1yMS1IM2lMUVp3em43aHFNWm0tYmo5d2ZXUnVJWEFBN1B6TWF0NnU3amNqSXd6cXV5ZDk0ZGtHMFU0aDRiV1RQZU44MkFMdFFhTHFPbzJqY1pxT1Z6LVZiRzM5WEtxSktEeEd4ZF81d0NXQ1VDSXg4VDZJYnhWMFlzdDJTUGZpbEhvQQ?oc=5",
-          "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
-        },
-        {
           "title": "Nepal Telecom suffers Rs 88.51 million in damages from August 26 flood - myRepublica",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYVJfOTVQZFp6Z195aW9WZmtZcGdDc3ZwcGh2cUFvVTZwTWIxVTlvRFJsSmJIbzJzdVVfMmhCc0gwazYxby1ocXlyaDhxeXo4UUdXQk1sTFB4RnNnUks1LXdSMFY1S3MtcXU3VDlKcmk3UEVWdDZxeXZwRXdJYWUwdTlHeVFmak9iWThkLVpVVHRtLWsyYVpGd05yeVpiX0Ricm1Bc0NOQmR6ZEJFTVFHR2NHVEg5dUFtak9kMFJTaDUtZw?oc=5",
           "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Nepal Telecom contributes Rs 100 million to PM Natural Disaster Relief Fund - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnp0bzdfRURUa2toTEFXNENwb3ZWVHBjUlp4UHQySE0yOWM1ZW83Vl82Rm1yMS1IM2lMUVp3em43aHFNWm0tYmo5d2ZXUnVJWEFBN1B6TWF0NnU3amNqSXd6cXV5ZDk0ZGtHMFU0aDRiV1RQZU44MkFMdFFhTHFPbzJqY1pxT1Z6LVZiRzM5WEtxSktEeEd4ZF81d0NXQ1VDSXg4VDZJYnhWMFlzdDJTUGZpbEhvQQ?oc=5",
+          "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
@@ -355,14 +314,19 @@
           "pubDate": "Wed, 26 Aug 2026 08:13:12 GMT"
         },
         {
+          "title": "87 telecom towers disrupted in Rasuwa, Nuwakot and Dhading after flood - OnlineKhabar English News",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tUTIxNEpwTF9VRmctbjdyS1I0SzBCNjZnMmNiNFhlMHo3T3dUUFVVNUhLenhWTUZIcXNfdkd0NEVid2pHRlE5T1FITVdrWURDYVZ5UGhYdmNBWk01VERpSlJFNTktVHRhYUR4cmtsc01RVTJjTnZ3cQ?oc=5",
+          "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
+        },
+        {
           "title": "Nepal Telecom Extends Free Service by Three Days in the Bhotekoshi Flood-Affected Area - Ekantipur",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTWtuZkdrdFdwOHRmYk9TNWJjSzYxMHZveVBDakZyQmROSFd5azJaZlJjUHZ1RVFVWUxUMXN1QzFfaW9nenVWTm9zZ29qVUtSS3FTYmQ5a0U5dVhBVE52OWg2ak4wUEZkOVRQM0hyTWZyYVpjWGFrUzRxLXhLU1NkMVNkU1N1OWhCT1lMRXIyNFN6TWZoLTdLZkxaaUNVTnlubmNyZXBfM2VJS2REUk1Vc0QtenQ4dTZDMXdsYUxsd0xjWGxGMXlaRndDR0dTajZnYjZ6S0N4a08?oc=5",
           "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBaY1lnQUFYcThETFBudVh1Q3piVjBnQm84c2FiSzd6UGoxYWx3M0lob2ZmN2N3ZVFyaFF0SzBuQWM4R2ZqYTY1dUZjTWQtb241U1Rld29mdEM3YTdzZGJOMGJCN29UYWpETUh4Wk1BVG1DNTJ4cmw3MzloaVlPRnJYeU1OalI5Y0hDM1pXQndibVFjd2RNUU9fMGxKTnNpcW9iSWVvbjltRWlIRS1BTWgzYTVWNVZT?oc=5",
-          "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
+          "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm1RZjVyN3FucklXaTg0MHRUS29kUmJ5d1VmTGZxaGNuRm93SVZhcmRNNVJwc0t0XzQ0N2dmeGFIT19GUXFsNkdRNllwTmw1enIwOFZ1TjdwZ2VBOVllaUtwZUZjWGFfNDNsME5MMldxdURmOTI4OTJPWFNVc3k3TzdmMUtFLVZMd0s0VWdfMVFXTjJ6dS1tWU5UR2g2amtIbWo2VF9XWm1SdURhb25ZbXR2OE9zd0c1X1pqbnBiQQ?oc=5",
+          "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom Offers Free Voice, Data Until Further Notice for Rasuwa Flood-Hit Areas - NepaliTelecom",
@@ -373,11 +337,6 @@
           "title": "Nepal Telecom Extends Free Communication Services in Flood-Affected Areas - Ratopati",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYl96d3l1THhGSDd2czZBNkFQSXlGYlJYV1paZVROM2pKdEotdlJqam16WWMwZXFfM3hlWVlMa0dLZ2xaYTFyYWdscVQxcGltVjRNdWhhNXd6VnN2RmRJRDN6cnVnN1hraV80dm9OYldZQlhULTYxYUhHZnh1RUw0YmxUZ0djOWdYOWNPdjZuSXROeVJXY3hqQlFEQ3lRTjNrTnVVZ0x0NTQ?oc=5",
           "pubDate": "Thu, 27 Aug 2026 09:08:09 GMT"
-        },
-        {
-          "title": "Nepal Telecom, Ncell restoring services in flood-hit areas - The Rising Nepal",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1keTl2RkhJcERRcFNsbjBjRTBSeU54QnZPQVZEX3d1ZnRWMWFVcHBPb0sxSGVORjM0TF96bEpjRXhoTUxGVzdGaDc3ejhnX05s?oc=5",
-          "pubDate": "Thu, 10 Sep 2026 00:46:10 GMT"
         }
       ]
     }
