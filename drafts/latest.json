@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-08T17:36",
-  "fetched_utc": "2026-12-08T11:51:49.412Z",
+  "fetched_npt": "2026-12-09T18:30",
+  "fetched_utc": "2026-12-09T12:45:36.511Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -59,8 +59,8 @@
       ]
     },
     "paths": {
-      "north": 131,
-      "south": 232,
+      "north": 130,
+      "south": 233,
       "other": 0,
       "unique": [
         {
@@ -164,15 +164,6 @@
         },
         {
           "hops": [
-            12779,
-            23764,
-            23752
-          ],
-          "n": 3,
-          "klass": "north"
-        },
-        {
-          "hops": [
             48185,
             9498,
             23752
@@ -207,11 +198,20 @@
           ],
           "n": 3,
           "klass": "south"
+        },
+        {
+          "hops": [
+            48362,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
         }
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-08T11:51:45.110000"
+    "latestPathTime": "2026-12-09T12:45:32.340000"
   },
   "news": [
     {
@@ -230,9 +230,9 @@
       "ok": true,
       "items": [
         {
-          "title": "भोटेकोशी बाढी प्रभावित क्षेत्र थप तीन महिना विपद् सङ्कटग्रस्त घोषणा",
-          "link": "https://www.onlinekhabar.com/2026/12/2072959/bhotekoshi-flood-affected-areas-declared-disaster-hit-for-another-three-months",
-          "pubDate": "Tue, 08 Dec 2026 09:13:30 +0000"
+          "title": "बाढीले घर गुमेपछि विद्यालयमै आश्रय",
+          "link": "https://www.onlinekhabar.com/2026/12/2073702/shelter-at-school-after-losing-home-in-flood",
+          "pubDate": "Wed, 09 Dec 2026 09:44:44 +0000"
         }
       ]
     },
@@ -252,8 +252,8 @@
       "ok": true,
       "items": [
         {
-          "title": "Experts urge rethink of infrastructure and settlement planning after Bhotekoshi disaster",
-          "link": "https://kathmandupost.com/money/2026/12/07/experts-urge-rethink-of-infrastructure-and-settlement-planning-after-bhotekoshi-disaster",
+          "title": "Nepal Telecom extends mobile coverage to remote and tourist areas",
+          "link": "https://kathmandupost.com/national/2026/12/09/nepal-telecom-extends-mobile-coverage-to-remote-and-tourist-areas",
           "pubDate": ""
         }
       ]
@@ -266,14 +266,9 @@
       "ok": true,
       "items": [
         {
-          "title": "दुर्गम तथा पर्यटकीय क्षेत्रमा नेपाल टेलिकमको मोबाइल सेवा विस्तार",
-          "link": "https://www.ratopati.com/story/610412/nepal-telecom-expands-mobile-services-in-remote-and-tourist-areas",
-          "pubDate": "Tue, 08 Dec 2026 11:09:16 +0000"
-        },
-        {
-          "title": "भोटेकोशी र त्रिशूली बाढीपीडितको गुनासो, ‘सय दिन बित्दा पनि राज्यले हेरेन’",
-          "link": "https://www.ratopati.com/story/610405/bhotekoshi-and-trishuli-flood-victims-complain-the-state-has-not-looked-into-it-even-after-a-hundred-days",
-          "pubDate": "Tue, 08 Dec 2026 10:58:27 +0000"
+          "title": "भोटेकोशी बाढीमा ज्यान गुमाएका थप १७ जनाको शव पहिचान",
+          "link": "https://www.ratopati.com/story/610661/bodies-of-17-more-people-who-lost-their-lives-in-the-bhotekoshi-flood-identified",
+          "pubDate": "Wed, 09 Dec 2026 11:12:48 +0000"
         }
       ]
     },
@@ -295,9 +290,9 @@
           "pubDate": "Wed, 26 Aug 2026 06:16:07 GMT"
         },
         {
-          "title": "Nepal Telecom contributes Rs 100 million to PM Natural Disaster Relief Fund - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnp0bzdfRURUa2toTEFXNENwb3ZWVHBjUlp4UHQySE0yOWM1ZW83Vl82Rm1yMS1IM2lMUVp3em43aHFNWm0tYmo5d2ZXUnVJWEFBN1B6TWF0NnU3amNqSXd6cXV5ZDk0ZGtHMFU0aDRiV1RQZU44MkFMdFFhTHFPbzJqY1pxT1Z6LVZiRzM5WEtxSktEeEd4ZF81d0NXQ1VDSXg4VDZJYnhWMFlzdDJTUGZpbEhvQQ?oc=5",
-          "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
+          "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBaY1lnQUFYcThETFBudVh1Q3piVjBnQm84c2FiSzd6UGoxYWx3M0lob2ZmN2N3ZVFyaFF0SzBuQWM4R2ZqYTY1dUZjTWQtb241U1Rld29mdEM3YTdzZGJOMGJCN29UYWpETUh4Wk1BVG1DNTJ4cmw3MzloaVlPRnJYeU1OalI5Y0hDM1pXQndibVFjd2RNUU9fMGxKTnNpcW9iSWVvbjltRWlIRS1BTWgzYTVWNVZT?oc=5",
+          "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom suffers Rs 88.51 million in damages from August 26 flood - myRepublica",
@@ -330,9 +325,9 @@
           "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBaY1lnQUFYcThETFBudVh1Q3piVjBnQm84c2FiSzd6UGoxYWx3M0lob2ZmN2N3ZVFyaFF0SzBuQWM4R2ZqYTY1dUZjTWQtb241U1Rld29mdEM3YTdzZGJOMGJCN29UYWpETUh4Wk1BVG1DNTJ4cmw3MzloaVlPRnJYeU1OalI5Y0hDM1pXQndibVFjd2RNUU9fMGxKTnNpcW9iSWVvbjltRWlIRS1BTWgzYTVWNVZT?oc=5",
-          "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
+          "title": "Nepal Telecom contributes Rs 100 million to PM Natural Disaster Relief Fund - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnp0bzdfRURUa2toTEFXNENwb3ZWVHBjUlp4UHQySE0yOWM1ZW83Vl82Rm1yMS1IM2lMUVp3em43aHFNWm0tYmo5d2ZXUnVJWEFBN1B6TWF0NnU3amNqSXd6cXV5ZDk0ZGtHMFU0aDRiV1RQZU44MkFMdFFhTHFPbzJqY1pxT1Z6LVZiRzM5WEtxSktEeEd4ZF81d0NXQ1VDSXg4VDZJYnhWMFlzdDJTUGZpbEhvQQ?oc=5",
+          "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom Offers Free Voice, Data Until Further Notice for Rasuwa Flood-Hit Areas - NepaliTelecom",
