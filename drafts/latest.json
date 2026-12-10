@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-09T18:30",
-  "fetched_utc": "2026-12-09T12:45:36.511Z",
+  "fetched_npt": "2026-12-10T21:07",
+  "fetched_utc": "2026-12-10T15:22:04.022Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -59,30 +59,22 @@
       ]
     },
     "paths": {
-      "north": 130,
-      "south": 233,
+      "north": 0,
+      "south": 348,
       "other": 0,
       "unique": [
         {
           "hops": [
-            23764,
+            24482,
+            9498,
             23752
           ],
-          "n": 8,
-          "klass": "north"
+          "n": 10,
+          "klass": "south"
         },
         {
           "hops": [
             8218,
-            23764,
-            23752
-          ],
-          "n": 6,
-          "klass": "north"
-        },
-        {
-          "hops": [
-            24482,
             9498,
             23752
           ],
@@ -100,17 +92,26 @@
         },
         {
           "hops": [
-            24482,
-            23764,
+            13030,
+            9498,
             23752
           ],
-          "n": 5,
-          "klass": "north"
+          "n": 4,
+          "klass": "south"
         },
         {
           "hops": [
             9002,
             6453,
+            23752
+          ],
+          "n": 4,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            12779,
+            9498,
             23752
           ],
           "n": 4,
@@ -147,11 +148,11 @@
         {
           "hops": [
             2914,
-            23764,
+            9498,
             23752
           ],
           "n": 3,
-          "klass": "north"
+          "klass": "south"
         },
         {
           "hops": [
@@ -173,6 +174,16 @@
         },
         {
           "hops": [
+            34927,
+            57463,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
+        },
+        {
+          "hops": [
             3214,
             9498,
             23752
@@ -182,18 +193,8 @@
         },
         {
           "hops": [
-            49544,
-            23764,
-            23752
-          ],
-          "n": 3,
-          "klass": "north"
-        },
-        {
-          "hops": [
-            34019,
-            3303,
-            6453,
+            271253,
+            9498,
             23752
           ],
           "n": 3,
@@ -201,7 +202,7 @@
         },
         {
           "hops": [
-            48362,
+            49544,
             9498,
             23752
           ],
@@ -211,7 +212,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-09T12:45:32.340000"
+    "latestPathTime": "2026-12-10T15:21:59.900000"
   },
   "news": [
     {
@@ -228,13 +229,7 @@
       "url": "https://www.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "बाढीले घर गुमेपछि विद्यालयमै आश्रय",
-          "link": "https://www.onlinekhabar.com/2026/12/2073702/shelter-at-school-after-losing-home-in-flood",
-          "pubDate": "Wed, 09 Dec 2026 09:44:44 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "rising-nepal",
@@ -252,8 +247,8 @@
       "ok": true,
       "items": [
         {
-          "title": "Nepal Telecom extends mobile coverage to remote and tourist areas",
-          "link": "https://kathmandupost.com/national/2026/12/09/nepal-telecom-extends-mobile-coverage-to-remote-and-tourist-areas",
+          "title": "Indian man arrested over suspected sexual abuse of flood-displaced girls",
+          "link": "https://kathmandupost.com/national/2026/12/10/indian-man-arrested-over-suspected-sexual-abuse-of-flood-displaced-girls",
           "pubDate": ""
         }
       ]
@@ -264,13 +259,7 @@
       "url": "https://www.ratopati.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "भोटेकोशी बाढीमा ज्यान गुमाएका थप १७ जनाको शव पहिचान",
-          "link": "https://www.ratopati.com/story/610661/bodies-of-17-more-people-who-lost-their-lives-in-the-bhotekoshi-flood-identified",
-          "pubDate": "Wed, 09 Dec 2026 11:12:48 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "gnews-en",
@@ -300,14 +289,14 @@
           "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1h4Y2ppQ2x1Z1lUbmVOMUVJZC1xOTlLWGJQWUdma1dtMU9TYTJfYVB2UmgxcTg4MVYtaTAtRzRBazdSeUZNeDk1M1VZWWEtb3psQldDb2cyUXRKdEp2UVBCMFlxTkFPZ2Rha2ZsVVctaGdJaHBUZlFhaXg3NHR2WGFwWVdGRWZsTlFPb3k2UkVVTm1yRl94U2ZSMTlMU1FVN3pfUlRTN2RMMUdweTM4UQ?oc=5",
-          "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
-        },
-        {
           "title": "Nepal Telecom’s relief and telecom services in Bhotekoshi flood-hit areas - NepaliTelecom",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRk0xdUU0QUItb2I3UnB3MHBTLXBiaThhOUZuOHlIU0JXVU8tV0xDZmpuT1FGT3M0MVJMOUFuekZkTTRVMk10VzlrTlQ3eGtvcDJvd2lfU2h0MUtKUDFvRVZDeGFDSklFWmVEekxSZkpBUFFKODJteDh6V3JBcUdGYlFFdFZKb25wOUZyNUNzZDAwVHV5UEtRT3U1V2FBTTFRUUVCY244Qm1VMXZIOVF3X3ZSWEZOZw?oc=5",
           "pubDate": "Mon, 21 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1h4Y2ppQ2x1Z1lUbmVOMUVJZC1xOTlLWGJQWUdma1dtMU9TYTJfYVB2UmgxcTg4MVYtaTAtRzRBazdSeUZNeDk1M1VZWWEtb3psQldDb2cyUXRKdEp2UVBCMFlxTkFPZ2Rha2ZsVVctaGdJaHBUZlFhaXg3NHR2WGFwWVdGRWZsTlFPb3k2UkVVTm1yRl94U2ZSMTlMU1FVN3pfUlRTN2RMMUdweTM4UQ?oc=5",
+          "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Mobile services restored in flood-affected areas - The Rising Nepal",
