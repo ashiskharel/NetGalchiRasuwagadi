@@ -1,0 +1,305 @@
+{
+  "fetched_npt": "2026-12-12T21:20",
+  "fetched_utc": "2026-12-12T15:35:58.563Z",
+  "notice": "Draft only. Never auto-applied to status chips.",
+  "published_chips": [
+    {
+      "id": "northern-transit-ctgnet",
+      "status": "degraded",
+      "as_of": "2026-08-28"
+    },
+    {
+      "id": "galchhi-trishuli-fiber",
+      "status": "up",
+      "as_of": "2026-08-26"
+    },
+    {
+      "id": "trishuli-rasuwagadhi-fiber",
+      "status": "down",
+      "as_of": "2026-08-26"
+    },
+    {
+      "id": "microwave-north-trishuli",
+      "status": "degraded",
+      "as_of": "2026-08-27"
+    },
+    {
+      "id": "tatopani-khasa",
+      "status": "unknown",
+      "as_of": "2026-08-28"
+    },
+    {
+      "id": "southern-india-transits",
+      "status": "up",
+      "as_of": "2026-08-28"
+    },
+    {
+      "id": "starlink-backup",
+      "status": "unlicensed",
+      "as_of": "2026-06-03"
+    }
+  ],
+  "ris": {
+    "ok": true,
+    "error": null,
+    "neighbours": {
+      "left": [
+        23764,
+        4755,
+        6453,
+        9498
+      ],
+      "right": [
+        131341,
+        136794,
+        139022,
+        14789,
+        45353,
+        58456
+      ]
+    },
+    "paths": {
+      "north": 0,
+      "south": 346,
+      "other": 0,
+      "unique": [
+        {
+          "hops": [
+            24482,
+            9498,
+            23752
+          ],
+          "n": 10,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            8218,
+            9498,
+            23752
+          ],
+          "n": 6,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            6461,
+            9498,
+            23752
+          ],
+          "n": 5,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            199524,
+            9498,
+            23752
+          ],
+          "n": 5,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            13030,
+            9498,
+            23752
+          ],
+          "n": 4,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            9002,
+            6453,
+            23752
+          ],
+          "n": 4,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            12779,
+            9498,
+            23752
+          ],
+          "n": 4,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            14840,
+            9498,
+            23752
+          ],
+          "n": 4,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            47147,
+            3320,
+            6453,
+            23752
+          ],
+          "n": 4,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            2914,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            3491,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            48185,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            34927,
+            57463,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            3214,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            271253,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            49544,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
+        }
+      ]
+    },
+    "prefix": "202.70.64.0/19",
+    "latestPathTime": "2026-12-12T15:35:27.880000"
+  },
+  "news": [
+    {
+      "id": "onlinekhabar-en",
+      "lang": "en",
+      "url": "https://english.onlinekhabar.com/feed",
+      "filter": true,
+      "ok": true,
+      "items": [
+        {
+          "title": "Panel Bridge opens over Trishuli River, restoring connectivity after August floods",
+          "link": "https://english.onlinekhabar.com/panel-bridge-opens-over-trishuli-river-restoring-connectivity-after-august-floods.html",
+          "pubDate": "Fri, 11 Dec 2026 10:18:03 +0000"
+        },
+        {
+          "title": "Video circulating as Karnali flood footage actually shows Budhi Gandaki flood",
+          "link": "https://english.onlinekhabar.com/video-circulating-as-karnali-flood-footage-actually-shows-budhi-gandaki-flood.html",
+          "pubDate": "Fri, 11 Dec 2026 10:06:39 +0000"
+        }
+      ]
+    },
+    {
+      "id": "onlinekhabar-ne",
+      "lang": "ne",
+      "url": "https://www.onlinekhabar.com/feed",
+      "filter": true,
+      "ok": true,
+      "items": [
+        {
+          "title": "भोटेकोशी बाढी प्रभावित क्षेत्रको पुन:निर्माणसँगै पर्यटन प्रवर्द्धन गर्ने निर्णय",
+          "link": "https://www.onlinekhabar.com/2026/12/2075964/decision-to-promote-tourism-along-with-reconstruction-of-bhotekoshi-flood-affected-areas",
+          "pubDate": "Sat, 12 Dec 2026 14:33:24 +0000"
+        }
+      ]
+    },
+    {
+      "id": "rising-nepal",
+      "lang": "en",
+      "url": "https://risingnepaldaily.com/rss",
+      "filter": true,
+      "ok": true,
+      "items": [
+        {
+          "title": "Manaslu tourism rebounds after floods",
+          "link": "https://risingnepaldaily.com/news/89680",
+          "pubDate": "Sat, 12 Dec 2026 09:07:45 +0545"
+        }
+      ]
+    },
+    {
+      "id": "kathmandu-post",
+      "lang": "en",
+      "url": "https://kathmandupost.com/rss",
+      "filter": true,
+      "ok": true,
+      "items": []
+    },
+    {
+      "id": "ratopati",
+      "lang": "ne",
+      "url": "https://www.ratopati.com/feed",
+      "filter": true,
+      "ok": true,
+      "items": [
+        {
+          "title": "भोटेकोशी बाढीप्रभावित क्षेत्रको पुनःनिर्माण र पर्यटन प्रवर्द्धनका लागि पाँचबुँदे निर्णय",
+          "link": "https://www.ratopati.com/story/611365/five-point-decision-for-reconstruction-of-bhotekoshi-flood-affected-areas-and-promotion-of-tourism",
+          "pubDate": "Sat, 12 Dec 2026 14:51:32 +0000"
+        }
+      ]
+    },
+    {
+      "id": "gnews-en",
+      "lang": "en",
+      "optional": true,
+      "url": "https://news.google.com/rss/search?q=Nepal+Telecom+Rasuwa+OR+Rasuwagadhi+OR+Galchhi+OR+Bhotekoshi&hl=en-US&gl=US&ceid=US:en",
+      "ok": false,
+      "error": "503 https://news.google.com/rss/search?q=Nepal+Telecom+Rasuwa+OR+Rasuwagadhi+OR+Galchhi+OR+Bhotekoshi&hl=en-US&gl=US&ceid=US:en",
+      "items": []
+    }
+  ],
+  "issues": {
+    "error": "403 https://api.github.com/repos/ashiskharel/NetGalchiRasuwagadi/issues?labels=field-report&state=open&per_page=20"
+  },
+  "suggestions": [
+    "Northern CTGNet (AS23764) is **visible in RIS**. Keep the northern-transit chip as degraded/unknown until a named NTC source says the Galchhi–Rasuwagadhi fiber is repaired. Do **not** mark fiber `up` from BGP.",
+    "Southern India transits (Airtel/Tata) still appear. National internet is likely still on those paths.",
+    "Fiber, microwave, district site counts, Starlink: **no machine source**. Only update from a named NTC/news quote in `sources.json`."
+  ]
+}
