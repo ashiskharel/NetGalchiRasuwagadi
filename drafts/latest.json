@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-13T20:10",
-  "fetched_utc": "2026-12-13T14:25:50.109Z",
+  "fetched_npt": "2026-12-14T21:23",
+  "fetched_utc": "2026-12-14T15:38:10.855Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -60,7 +60,7 @@
     },
     "paths": {
       "north": 0,
-      "south": 347,
+      "south": 346,
       "other": 0,
       "unique": [
         {
@@ -212,7 +212,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-13T14:25:45.800000"
+    "latestPathTime": "2026-12-14T15:38:05.920000"
   },
   "news": [
     {
@@ -221,13 +221,7 @@
       "url": "https://english.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "DNA tests identify 30 Bhotekoshi Flood victims as bodies are handed over to families",
-          "link": "https://english.onlinekhabar.com/dna-tests-identify-30-bhotekoshi-flood-victims-as-bodies-are-handed-over-to-families.html",
-          "pubDate": "Sun, 13 Dec 2026 11:36:00 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "onlinekhabar-ne",
@@ -237,9 +231,14 @@
       "ok": true,
       "items": [
         {
-          "title": "भोटेकोशी बाढी : ३० जनाको शव परिवारलाई बुझाइयो",
-          "link": "https://www.onlinekhabar.com/2026/12/2076390/bhotekoshi-flood-bodies-of-30-people-handed-over-to-families",
-          "pubDate": "Sun, 13 Dec 2026 11:22:35 +0000"
+          "title": "कानुनले नचिन्ने पीआरसी परीक्षा खारेजीको फाइल दुई वर्षदेखि मन्त्रालयमा",
+          "link": "https://www.onlinekhabar.com/2026/12/2077165/the-file-for-the-cancellation-of-the-prc-exam-which-is-not-recognized-by-law-has-been-with-the-ministry-for-two-years",
+          "pubDate": "Mon, 14 Dec 2026 13:56:28 +0000"
+        },
+        {
+          "title": "त्रिविमा पढ्दै कमाउँदै कार्यक्रम : उपकुलपति कार्यालयले माग्यो इन्टर्नमा ४ जना",
+          "link": "https://www.onlinekhabar.com/2026/12/2077099/studying-while-earning-at-tu-vice-chancellors-office-seeks-4-people-in-erinton",
+          "pubDate": "Mon, 14 Dec 2026 10:17:57 +0000"
         }
       ]
     },
@@ -251,9 +250,14 @@
       "ok": true,
       "items": [
         {
-          "title": "Minister Chaudhary interacts with floods survivors in Rasuwa",
-          "link": "https://risingnepaldaily.com/news/89719",
-          "pubDate": "Sun, 13 Dec 2026 14:45:00 +0545"
+          "title": "Minister Badi for integration of resources for post-Bhotekoshi flood recovery",
+          "link": "https://risingnepaldaily.com/news/89770",
+          "pubDate": "Mon, 14 Dec 2026 20:19:25 +0545"
+        },
+        {
+          "title": "PDNA on Bhotekoshi flash flood: Rs 472.66 billion incurred in loss and damages",
+          "link": "https://risingnepaldaily.com/news/89762",
+          "pubDate": "Mon, 14 Dec 2026 17:11:08 +0545"
         }
       ]
     },
@@ -263,13 +267,7 @@
       "url": "https://kathmandupost.com/rss",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "Domestic airlines ordered to provide meals for long delays, full refunds for cancellations",
-          "link": "https://kathmandupost.com/national/2026/12/13/domestic-airlines-ordered-to-provide-meals-for-long-delays-full-refunds-for-cancellations",
-          "pubDate": ""
-        }
-      ]
+      "items": []
     },
     {
       "id": "ratopati",
@@ -277,7 +275,13 @@
       "url": "https://www.ratopati.com/feed",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "भोटेकोशी बाढीपछिको पुनःलाभ र पुनःनिर्माणमा स्रोतसाधन एकीकृत गर्न मन्त्री वादीको आग्रह",
+          "link": "https://www.ratopati.com/story/611757/minister-badi-urges-to-integrate-resources-for-recovery-and-reconstruction-after-bhotekoshi-flood",
+          "pubDate": "Mon, 14 Dec 2026 13:26:59 +0000"
+        }
+      ]
     },
     {
       "id": "gnews-en",
@@ -292,24 +296,19 @@
           "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom Services Disrupted by Flood Damage in Rasuwa and Nuwakot - Ratopati",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaS0zX3pVb25uRXFCTzZ0YTA3NTk3UkNzZHB6UnAyMVdob01hUElsMzVvc2llbzlsOG9OTzM5Z2VFTk42bzlFTzkyWTVhWHVDOW12bUJ2WTdLOGFKUjgwRWRNbm45eDJtMmFQY19aT3V6N2xYcmJFSERWTFZMbW15LTUzdDNGU0toYkNrb2hIVWdwRGhlR2tLZWxtMEs4aEozcVBNTG90MHBnS19Fd0gydjE3aHVfVG5HVXE5Y1FPNXQ?oc=5",
-          "pubDate": "Wed, 26 Aug 2026 06:16:07 GMT"
-        },
-        {
-          "title": "Nepal Telecom contributes Rs 100 million to PM Natural Disaster Relief Fund - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnp0bzdfRURUa2toTEFXNENwb3ZWVHBjUlp4UHQySE0yOWM1ZW83Vl82Rm1yMS1IM2lMUVp3em43aHFNWm0tYmo5d2ZXUnVJWEFBN1B6TWF0NnU3amNqSXd6cXV5ZDk0ZGtHMFU0aDRiV1RQZU44MkFMdFFhTHFPbzJqY1pxT1Z6LVZiRzM5WEtxSktEeEd4ZF81d0NXQ1VDSXg4VDZJYnhWMFlzdDJTUGZpbEhvQQ?oc=5",
-          "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
-        },
-        {
           "title": "Nepal Telecom suffers Rs 88.51 million in damages from August 26 flood - myRepublica",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYVJfOTVQZFp6Z195aW9WZmtZcGdDc3ZwcGh2cUFvVTZwTWIxVTlvRFJsSmJIbzJzdVVfMmhCc0gwazYxby1ocXlyaDhxeXo4UUdXQk1sTFB4RnNnUks1LXdSMFY1S3MtcXU3VDlKcmk3UEVWdDZxeXZwRXdJYWUwdTlHeVFmak9iWThkLVpVVHRtLWsyYVpGd05yeVpiX0Ricm1Bc0NOQmR6ZEJFTVFHR2NHVEg5dUFtak9kMFJTaDUtZw?oc=5",
           "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1h4Y2ppQ2x1Z1lUbmVOMUVJZC1xOTlLWGJQWUdma1dtMU9TYTJfYVB2UmgxcTg4MVYtaTAtRzRBazdSeUZNeDk1M1VZWWEtb3psQldDb2cyUXRKdEp2UVBCMFlxTkFPZ2Rha2ZsVVctaGdJaHBUZlFhaXg3NHR2WGFwWVdGRWZsTlFPb3k2UkVVTm1yRl94U2ZSMTlMU1FVN3pfUlRTN2RMMUdweTM4UQ?oc=5",
-          "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
+          "title": "Nepal Telecom Services Disrupted by Flood Damage in Rasuwa and Nuwakot - Ratopati",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaS0zX3pVb25uRXFCTzZ0YTA3NTk3UkNzZHB6UnAyMVdob01hUElsMzVvc2llbzlsOG9OTzM5Z2VFTk42bzlFTzkyWTVhWHVDOW12bUJ2WTdLOGFKUjgwRWRNbm45eDJtMmFQY19aT3V6N2xYcmJFSERWTFZMbW15LTUzdDNGU0toYkNrb2hIVWdwRGhlR2tLZWxtMEs4aEozcVBNTG90MHBnS19Fd0gydjE3aHVfVG5HVXE5Y1FPNXQ?oc=5",
+          "pubDate": "Wed, 26 Aug 2026 06:16:07 GMT"
+        },
+        {
+          "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm1RZjVyN3FucklXaTg0MHRUS29kUmJ5d1VmTGZxaGNuRm93SVZhcmRNNVJwc0t0XzQ0N2dmeGFIT19GUXFsNkdRNllwTmw1enIwOFZ1TjdwZ2VBOVllaUtwZUZjWGFfNDNsME5MMldxdURmOTI4OTJPWFNVc3k3TzdmMUtFLVZMd0s0VWdfMVFXTjJ6dS1tWU5UR2g2amtIbWo2VF9XWm1SdURhb25ZbXR2OE9zd0c1X1pqbnBiQQ?oc=5",
+          "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom Offers Free Voice, Data Until Further Notice for Rasuwa Flood-Hit Areas - NepaliTelecom",
@@ -322,29 +321,34 @@
           "pubDate": "Sat, 29 Aug 2026 00:40:00 GMT"
         },
         {
+          "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1h4Y2ppQ2x1Z1lUbmVOMUVJZC1xOTlLWGJQWUdma1dtMU9TYTJfYVB2UmgxcTg4MVYtaTAtRzRBazdSeUZNeDk1M1VZWWEtb3psQldDb2cyUXRKdEp2UVBCMFlxTkFPZ2Rha2ZsVVctaGdJaHBUZlFhaXg3NHR2WGFwWVdGRWZsTlFPb3k2UkVVTm1yRl94U2ZSMTlMU1FVN3pfUlRTN2RMMUdweTM4UQ?oc=5",
+          "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
+        },
+        {
           "title": "87 telecom towers disrupted in Rasuwa, Nuwakot and Dhading after flood - OnlineKhabar English News",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tUTIxNEpwTF9VRmctbjdyS1I0SzBCNjZnMmNiNFhlMHo3T3dUUFVVNUhLenhWTUZIcXNfdkd0NEVid2pHRlE5T1FITVdrWURDYVZ5UGhYdmNBWk01VERpSlJFNTktVHRhYUR4cmtsc01RVTJjTnZ3cQ?oc=5",
           "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBaY1lnQUFYcThETFBudVh1Q3piVjBnQm84c2FiSzd6UGoxYWx3M0lob2ZmN2N3ZVFyaFF0SzBuQWM4R2ZqYTY1dUZjTWQtb241U1Rld29mdEM3YTdzZGJOMGJCN29UYWpETUh4Wk1BVG1DNTJ4cmw3MzloaVlPRnJYeU1OalI5Y0hDM1pXQndibVFjd2RNUU9fMGxKTnNpcW9iSWVvbjltRWlIRS1BTWgzYTVWNVZT?oc=5",
-          "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
+          "title": "Nepal Telecom contributes Rs 100 million to PM Natural Disaster Relief Fund - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnp0bzdfRURUa2toTEFXNENwb3ZWVHBjUlp4UHQySE0yOWM1ZW83Vl82Rm1yMS1IM2lMUVp3em43aHFNWm0tYmo5d2ZXUnVJWEFBN1B6TWF0NnU3amNqSXd6cXV5ZDk0ZGtHMFU0aDRiV1RQZU44MkFMdFFhTHFPbzJqY1pxT1Z6LVZiRzM5WEtxSktEeEd4ZF81d0NXQ1VDSXg4VDZJYnhWMFlzdDJTUGZpbEhvQQ?oc=5",
+          "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "NTC provides free telephone, SMS and internet service in flood-hit areas - The Rising Nepal",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56LUplMEYyaVNVNWxIZnR3RVc2a282WGZDcEpQejRhS1o2V0h2S0x5d0FGVVp5REl0Mzd1cmVzNFNCekt2ektsdGktb0xrZ1B3?oc=5",
-          "pubDate": "Wed, 26 Aug 2026 08:13:12 GMT"
-        },
-        {
-          "title": "Nepal Telecom Extends Free Communication Services in Flood-Affected Areas - Ratopati",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYl96d3l1THhGSDd2czZBNkFQSXlGYlJYV1paZVROM2pKdEotdlJqam16WWMwZXFfM3hlWVlMa0dLZ2xaYTFyYWdscVQxcGltVjRNdWhhNXd6VnN2RmRJRDN6cnVnN1hraV80dm9OYldZQlhULTYxYUhHZnh1RUw0YmxUZ0djOWdYOWNPdjZuSXROeVJXY3hqQlFEQ3lRTjNrTnVVZ0x0NTQ?oc=5",
-          "pubDate": "Thu, 27 Aug 2026 09:08:09 GMT"
+          "title": "Nepal Telecom employees contribute over Rs 20 million to disaster relief fund - myRepublica",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFF0elV3ZE5MYUhhRTBLTDBJOWdreHZXTXNZazVjNkxaM2g0Ui1iYWJXUU1vdU5TN1lfQTNscUh1ckx5S3FpUHhOcnlJekhNSHBOZ2JjLVpBMXM0YlBfdWNSWEFnVlU3U2oxNlA5NEhLUWFsUzVTb0g5M3hMODFjZUNkR0c5b2U5WUlpMUlscHZhYUZyLXJKRGtsQnBvMjJaT3ZMUkhIR0tpeUlacVNQblhqSHZNM1h4V1ZvRVNnY1JJS0sybXRCY1ktU3gtVm8?oc=5",
+          "pubDate": "Tue, 08 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Bhotekoshi floods cause damages worth Rs 45 crore on telecom infra - NepaliTelecom",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ3FFS0FUY1pxbjhHVjUzWXVYS0FWVjJhLWtiaXlVYmpMeHZjS0NHSmdFYXB0THVPRWRWVGEzWmJuNDdlVHdPbEJCbU81YW5JVnFZLXNHNnpBNV9WNXE4cHp3SmtQU2k4MkFUTkpRQVJnNENhUGFLUHB0MUVKUkxoMTJFYnppX3lfQkZCcFV1QnJSY3RSMWdZOTBDQl9aa29IeW9hX2h2YTBzbG1EQTN2dmpoUTVrSzhscDBaVTZ2cFpKZjQ?oc=5",
           "pubDate": "Sun, 06 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "NTC provides free telephone, SMS and internet service in flood-hit areas - The Rising Nepal",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56LUplMEYyaVNVNWxIZnR3RVc2a282WGZDcEpQejRhS1o2V0h2S0x5d0FGVVp5REl0Mzd1cmVzNFNCekt2ektsdGktb0xrZ1B3?oc=5",
+          "pubDate": "Wed, 26 Aug 2026 08:13:12 GMT"
         }
       ]
     }
