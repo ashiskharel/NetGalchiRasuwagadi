@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-16T18:07",
-  "fetched_utc": "2026-12-16T12:22:37.463Z",
+  "fetched_npt": "2026-12-17T13:02",
+  "fetched_utc": "2026-12-17T07:17:29.666Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -59,7 +59,7 @@
     },
     "paths": {
       "north": 133,
-      "south": 228,
+      "south": 227,
       "other": 0,
       "unique": [
         {
@@ -110,15 +110,6 @@
           "hops": [
             9002,
             6453,
-            23752
-          ],
-          "n": 4,
-          "klass": "south"
-        },
-        {
-          "hops": [
-            14840,
-            9498,
             23752
           ],
           "n": 4,
@@ -190,6 +181,15 @@
         },
         {
           "hops": [
+            14840,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
+        },
+        {
+          "hops": [
             49544,
             23764,
             23752
@@ -210,7 +210,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-16T12:22:32.420000"
+    "latestPathTime": "2026-12-17T07:17:24.580000"
   },
   "news": [
     {
@@ -229,9 +229,9 @@
       "ok": true,
       "items": [
         {
-          "title": "भोटेकोशी बाढी : ४ खर्ब ७२ अर्ब ६६ करोड बराबरको क्षति",
-          "link": "https://www.onlinekhabar.com/2026/12/2078463/bhotekoshi-flood-damage-worth-rs-472-66-billion",
-          "pubDate": "Wed, 16 Dec 2026 09:55:57 +0000"
+          "title": "भोटेकोशी बाढी प्रभावित क्षेत्रमा पुन:स्थापना प्रयास : आफ्नै घर सफा गर्दा पनि आम्दानी",
+          "link": "https://www.onlinekhabar.com/2026/12/2078901/rehabilitation-efforts-in-bhotekoshi-flood-affected-areas-income-even-from-cleaning-your-own-house",
+          "pubDate": "Thu, 17 Dec 2026 04:00:57 +0000"
         }
       ]
     },
@@ -249,7 +249,13 @@
       "url": "https://kathmandupost.com/rss",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "Flood takes husband, accident takes away mother’s livelihood",
+          "link": "https://kathmandupost.com/national/2026/12/16/flood-takes-husband-accident-takes-away-mother-s-livelihood",
+          "pubDate": ""
+        }
+      ]
     },
     {
       "id": "ratopati",
@@ -257,13 +263,7 @@
       "url": "https://www.ratopati.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "पुनर्वासमा अन्योल : रसुवामा छैन जग्गा, ३ लाखले कहाँ आउँछ घडेरी ?",
-          "link": "https://www.ratopati.com/story/612184/confusion-over-resettlement-there-is-no-land-in-rasuwa-where-will-the-300000-rupees-come-from",
-          "pubDate": "Wed, 16 Dec 2026 12:15:00 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "gnews-en",
@@ -293,14 +293,14 @@
           "pubDate": "Mon, 21 Sep 2026 07:00:00 GMT"
         },
         {
+          "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm1RZjVyN3FucklXaTg0MHRUS29kUmJ5d1VmTGZxaGNuRm93SVZhcmRNNVJwc0t0XzQ0N2dmeGFIT19GUXFsNkdRNllwTmw1enIwOFZ1TjdwZ2VBOVllaUtwZUZjWGFfNDNsME5MMldxdURmOTI4OTJPWFNVc3k3TzdmMUtFLVZMd0s0VWdfMVFXTjJ6dS1tWU5UR2g2amtIbWo2VF9XWm1SdURhb25ZbXR2OE9zd0c1X1pqbnBiQQ?oc=5",
+          "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
+        },
+        {
           "title": "Nepal Telecom employees contribute over Rs 20 million to disaster relief fund - myRepublica",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFF0elV3ZE5MYUhhRTBLTDBJOWdreHZXTXNZazVjNkxaM2g0Ui1iYWJXUU1vdU5TN1lfQTNscUh1ckx5S3FpUHhOcnlJekhNSHBOZ2JjLVpBMXM0YlBfdWNSWEFnVlU3U2oxNlA5NEhLUWFsUzVTb0g5M3hMODFjZUNkR0c5b2U5WUlpMUlscHZhYUZyLXJKRGtsQnBvMjJaT3ZMUkhIR0tpeUlacVNQblhqSHZNM1h4V1ZvRVNnY1JJS0sybXRCY1ktU3gtVm8?oc=5",
           "pubDate": "Tue, 08 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBaY1lnQUFYcThETFBudVh1Q3piVjBnQm84c2FiSzd6UGoxYWx3M0lob2ZmN2N3ZVFyaFF0SzBuQWM4R2ZqYTY1dUZjTWQtb241U1Rld29mdEM3YTdzZGJOMGJCN29UYWpETUh4Wk1BVG1DNTJ4cmw3MzloaVlPRnJYeU1OalI5Y0hDM1pXQndibVFjd2RNUU9fMGxKTnNpcW9iSWVvbjltRWlIRS1BTWgzYTVWNVZT?oc=5",
-          "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom Services Disrupted by Flood Damage in Rasuwa and Nuwakot - Ratopati",
@@ -323,9 +323,9 @@
           "pubDate": "Sun, 30 Aug 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm1RZjVyN3FucklXaTg0MHRUS29kUmJ5d1VmTGZxaGNuRm93SVZhcmRNNVJwc0t0XzQ0N2dmeGFIT19GUXFsNkdRNllwTmw1enIwOFZ1TjdwZ2VBOVllaUtwZUZjWGFfNDNsME5MMldxdURmOTI4OTJPWFNVc3k3TzdmMUtFLVZMd0s0VWdfMVFXTjJ6dS1tWU5UR2g2amtIbWo2VF9XWm1SdURhb25ZbXR2OE9zd0c1X1pqbnBiQQ?oc=5",
-          "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
+          "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBaY1lnQUFYcThETFBudVh1Q3piVjBnQm84c2FiSzd6UGoxYWx3M0lob2ZmN2N3ZVFyaFF0SzBuQWM4R2ZqYTY1dUZjTWQtb241U1Rld29mdEM3YTdzZGJOMGJCN29UYWpETUh4Wk1BVG1DNTJ4cmw3MzloaVlPRnJYeU1OalI5Y0hDM1pXQndibVFjd2RNUU9fMGxKTnNpcW9iSWVvbjltRWlIRS1BTWgzYTVWNVZT?oc=5",
+          "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom suffers Rs 88.51 million in damages from August 26 flood - myRepublica",

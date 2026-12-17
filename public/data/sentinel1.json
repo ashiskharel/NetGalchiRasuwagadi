@@ -1,5 +1,5 @@
 {
-  "fetched_utc": "2026-12-16T12:22:37.466Z",
+  "fetched_utc": "2026-12-17T07:17:29.667Z",
   "stills": [
     {
       "date": "2026-08-28",
@@ -324,6 +324,18 @@
       "north": 29.524977,
       "east": 86.748566,
       "scene": "S1D_IW_GRDH_1SDV_20261214T122140_20261214T122205_005901_00B630_F469"
+    },
+    {
+      "date": "2026-12-17",
+      "startTime": "2026-12-17T00:10:36Z",
+      "platform": "Sentinel-1D",
+      "direction": "DESCENDING",
+      "browse": "https://datapool.asf.alaska.edu/BROWSE/SD/S1D_IW_GRDH_1SDV_20261217T001036_20261217T001101_005937_00B769_30C0.jpg",
+      "south": 27.070494,
+      "west": 85.230324,
+      "north": 28.998182,
+      "east": 88.038925,
+      "scene": "S1D_IW_GRDH_1SDV_20261217T001036_20261217T001101_005937_00B769_30C0"
     }
   ]
 }
