@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-18T12:19",
-  "fetched_utc": "2026-12-18T06:34:07.813Z",
+  "fetched_npt": "2026-12-19T11:55",
+  "fetched_utc": "2026-12-19T06:10:53.641Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -59,7 +59,7 @@
     },
     "paths": {
       "north": 134,
-      "south": 227,
+      "south": 228,
       "other": 0,
       "unique": [
         {
@@ -210,7 +210,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-18T06:34:04.250000"
+    "latestPathTime": "2026-12-19T06:10:51.670000"
   },
   "news": [
     {
@@ -219,13 +219,7 @@
       "url": "https://english.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "Nepal&#8217;s 5G rollout stalls as telecom operators hesitate over investment",
-          "link": "https://english.onlinekhabar.com/nepal-5g-stalls-over-investment.html",
-          "pubDate": "Fri, 18 Dec 2026 05:15:00 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "onlinekhabar-ne",
@@ -263,13 +257,7 @@
       "url": "https://www.ratopati.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "भोटेकोशी र कालीगण्डकी करिडोर विपद् सम्बन्धी संसदीय विशेष समितिको बैठक स्थगित",
-          "link": "https://www.ratopati.com/story/612542/meeting-of-parliamentary-special-committee-on-bhotekoshi-and-kaligandaki-corridor-disasters-postponed",
-          "pubDate": "Fri, 18 Dec 2026 05:05:31 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "gnews-en",
@@ -278,6 +266,16 @@
       "url": "https://news.google.com/rss/search?q=Nepal+Telecom+Rasuwa+OR+Rasuwagadhi+OR+Galchhi+OR+Bhotekoshi&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
       "items": [
+        {
+          "title": "Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUldkSTl0Sm56S0o0elBPeUZsRmZra1NWM1JWSnlNZ1NIemlLLVdVazlYbTBtZzFMeWVmazYzSktyZlFpVnVQUHdFblFha1hiZHU2d2FmWVM1VU9ocnhhOUdDeHVSOERWRmVOanFKWnRQRWlWeVgzZ19ET0YybUx1UWJqV29OYklsTTd0WQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 20:14:44 GMT"
+        },
+        {
+          "title": "Nepal Telecom provides over 180.2 million rupees in relief and support to Bhotekoshi flood victims. - TechPana",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb1IxQ3JWVkF2Tk9nTTZWY3ppcEJ2MWJvLVQ0RDU5RHU3TnhiN3dRSzFIdkRCeFd4SkNPa2h1VjlTcGtMMFN5YUFqQWhWTVVmandZaDJfaVgwdGNoRnJnOXR2Q2FOUzd1cWV4MVJ0dXBsaE8tRloteklUSUg2dTh2cU9iTE1PNWhxWjhNQ1dWcGRrajEzU1VybmpBT29qWk9adFE?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 22:47:48 GMT"
+        },
         {
           "title": "Nepal Telecom suffers over NPR 88 million in infrastructure damage in Bhotekoshi floods - ET Telecom",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTUNIYUV2RGFPSEVnSWJSQVZZNmxyWHluaDhsSVZRZmY4SllfbWJ2Uy1WVlpKbjhFTXRuVlFYY1RjeldnMmFWc0NfQ0xTQ0k4THlZRjZ2b29iajlKTmNnVTVuN29ta2czWkNqSFpHUzVBN1JsVWtnR1RiWFBTN3RlbVcyaS1MY1EtRDUzNWt2RUxqNmt4RnpSeDlIeFdXYnhBSjEyWFZoSlBTWEt5VmFWMHFEbHA2T1NjU1BGcVlyV3A0QnREelg2aXkybWQ1eWdIOHNESE1neWxaa0xCYTlKZGhNYldNcHowY2NIetIB8gFBVV95cUxOaFZmM01JN1E4Mm8zaUhlUG9XSlNyT1VpQkkzWm9QRVd4cXV0WTJpNE1sd1FpeTNDQV9tUFI2SENGMVliSno1TF9RM0gwYTV6MV94NXhqbGZTRFZRLWpETDVMNkg4QW9FQWxtWWJZZ0hRZHBMZU0yTGJrRlpzUnBMejBIQ2o4QVIzQmV0U3NqN1NpeTFNcW1qeEtBQTlkYmZNN1pMakRHdDVXNUdLQkNkQVltcFk4b1U5LTJVLW55cUZLYUxybnk3cVRnTHZBR2pjTkhmYmRYZDM3cTZLS0d5U2lnOWxXRW9UVjA1RTJEREtsdw?oc=5",
@@ -289,14 +287,14 @@
           "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom Restores 1,093 FTTH Lines Damaged by Bhotekoshi Flood - TechPana",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkkwVDJPV0JZeW5EalhlMHAyVU5zYnM2VkFjX1hFWFZXZmI0WDBsSXVHbVVDbjV4ZlB0dXZ0YkFOTFM3R1QxRzRuekNXdEtDOEhnS05xS3dnVWo2Z2hBSzA1aGg0Mm1zVEh0OUVkTHJUYjZNM1pYMXRaWHBuc0tPdmNjVEpGN09JLUhLckh6SExhUlFzeXc?oc=5",
-          "pubDate": "Thu, 10 Sep 2026 07:00:00 GMT"
-        },
-        {
           "title": "Nepal Telecom employees contribute over Rs 20 million to disaster relief fund - myRepublica",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWFF0elV3ZE5MYUhhRTBLTDBJOWdreHZXTXNZazVjNkxaM2g0Ui1iYWJXUU1vdU5TN1lfQTNscUh1ckx5S3FpUHhOcnlJekhNSHBOZ2JjLVpBMXM0YlBfdWNSWEFnVlU3U2oxNlA5NEhLUWFsUzVTb0g5M3hMODFjZUNkR0c5b2U5WUlpMUlscHZhYUZyLXJKRGtsQnBvMjJaT3ZMUkhIR0tpeUlacVNQblhqSHZNM1h4V1ZvRVNnY1JJS0sybXRCY1ktU3gtVm8?oc=5",
           "pubDate": "Tue, 08 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1h4Y2ppQ2x1Z1lUbmVOMUVJZC1xOTlLWGJQWUdma1dtMU9TYTJfYVB2UmgxcTg4MVYtaTAtRzRBazdSeUZNeDk1M1VZWWEtb3psQldDb2cyUXRKdEp2UVBCMFlxTkFPZ2Rha2ZsVVctaGdJaHBUZlFhaXg3NHR2WGFwWVdGRWZsTlFPb3k2UkVVTm1yRl94U2ZSMTlMU1FVN3pfUlRTN2RMMUdweTM4UQ?oc=5",
+          "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom’s relief and telecom services in Bhotekoshi flood-hit areas - NepaliTelecom",
@@ -304,14 +302,9 @@
           "pubDate": "Mon, 21 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm1RZjVyN3FucklXaTg0MHRUS29kUmJ5d1VmTGZxaGNuRm93SVZhcmRNNVJwc0t0XzQ0N2dmeGFIT19GUXFsNkdRNllwTmw1enIwOFZ1TjdwZ2VBOVllaUtwZUZjWGFfNDNsME5MMldxdURmOTI4OTJPWFNVc3k3TzdmMUtFLVZMd0s0VWdfMVFXTjJ6dS1tWU5UR2g2amtIbWo2VF9XWm1SdURhb25ZbXR2OE9zd0c1X1pqbnBiQQ?oc=5",
-          "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1h4Y2ppQ2x1Z1lUbmVOMUVJZC1xOTlLWGJQWUdma1dtMU9TYTJfYVB2UmgxcTg4MVYtaTAtRzRBazdSeUZNeDk1M1VZWWEtb3psQldDb2cyUXRKdEp2UVBCMFlxTkFPZ2Rha2ZsVVctaGdJaHBUZlFhaXg3NHR2WGFwWVdGRWZsTlFPb3k2UkVVTm1yRl94U2ZSMTlMU1FVN3pfUlRTN2RMMUdweTM4UQ?oc=5",
-          "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
+          "title": "Nepal Telecom contributes Rs 100 million to PM Natural Disaster Relief Fund - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnp0bzdfRURUa2toTEFXNENwb3ZWVHBjUlp4UHQySE0yOWM1ZW83Vl82Rm1yMS1IM2lMUVp3em43aHFNWm0tYmo5d2ZXUnVJWEFBN1B6TWF0NnU3amNqSXd6cXV5ZDk0ZGtHMFU0aDRiV1RQZU44MkFMdFFhTHFPbzJqY1pxT1Z6LVZiRzM5WEtxSktEeEd4ZF81d0NXQ1VDSXg4VDZJYnhWMFlzdDJTUGZpbEhvQQ?oc=5",
+          "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom Services Disrupted by Flood Damage in Rasuwa and Nuwakot - Ratopati",
@@ -327,11 +320,6 @@
           "title": "Nepal Telecom’s damaged fibre network restored in Rasuwagadhi, Betrawati - Khabarhub",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40MUU0OF8za1RtVXRLOUtvSjhfTVBkZExaeGxPcjlsSTY0N2YtZElSd1VwdVJ1cHo2UVFNUkxscjlTa2ZwTjlIMG4tWkxBSjJEY2lfNlZpS3Q?oc=5",
           "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "87 telecom towers disrupted in Rasuwa, Nuwakot and Dhading after flood - OnlineKhabar English News",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tUTIxNEpwTF9VRmctbjdyS1I0SzBCNjZnMmNiNFhlMHo3T3dUUFVVNUhLenhWTUZIcXNfdkd0NEVid2pHRlE5T1FITVdrWURDYVZ5UGhYdmNBWk01VERpSlJFNTktVHRhYUR4cmtsc01RVTJjTnZ3cQ?oc=5",
-          "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom Offers Free Voice, Data Until Further Notice for Rasuwa Flood-Hit Areas - NepaliTelecom",
