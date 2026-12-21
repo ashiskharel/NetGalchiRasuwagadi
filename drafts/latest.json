@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-20T12:02",
-  "fetched_utc": "2026-12-20T06:17:57.328Z",
+  "fetched_npt": "2026-12-21T13:00",
+  "fetched_utc": "2026-12-21T07:15:36.921Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -59,7 +59,7 @@
     },
     "paths": {
       "north": 134,
-      "south": 228,
+      "south": 227,
       "other": 0,
       "unique": [
         {
@@ -210,7 +210,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-20T06:17:53.100000"
+    "latestPathTime": "2026-12-21T07:15:35.330000"
   },
   "news": [
     {
@@ -221,9 +221,9 @@
       "ok": true,
       "items": [
         {
-          "title": "Nuwakot has enough flood relief supplies, but delivery to remote settlements delayed: CDO",
-          "link": "https://english.onlinekhabar.com/nuwakot-enough-flood-relief-supplies.html",
-          "pubDate": "Sun, 20 Dec 2026 05:17:42 +0000"
+          "title": "Opposition to take floods, ordinances and Devanganj incident to Parliament",
+          "link": "https://english.onlinekhabar.com/opposition-to-take-floods-parliament.html",
+          "pubDate": "Mon, 21 Dec 2026 06:39:00 +0000"
         }
       ]
     },
@@ -233,28 +233,7 @@
       "url": "https://www.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "नुवाकोट प्रशासन भन्छ- सबै बाढीपीडितले राहत पाएका छन्, एक लाख रुपैयाँ पठाउने तयारी पनि सकियो",
-          "link": "https://www.onlinekhabar.com/2026/12/2080703/nuwakot-administration-says-all-flood-victims-have-received-relief-preparations-to-send-rs-100000-have-also-been-completed",
-          "pubDate": "Sun, 20 Dec 2026 05:04:42 +0000"
-        },
-        {
-          "title": "कर्मचारी र पूर्वाधार समस्याले बाढीपीडितको गुनासो सम्बोधन गर्न समस्या : उत्तरगया अध्यक्ष अर्याल",
-          "link": "https://www.onlinekhabar.com/2026/12/2080660/staff-and-infrastructure-problems-hinder-addressing-complaints-of-flood-victims-uttargaya-chairman-aryal",
-          "pubDate": "Sun, 20 Dec 2026 02:22:40 +0000"
-        },
-        {
-          "title": "भोटेकोशी र कालीगण्डकी करिडोर विपद् सम्बन्धी विशेष समितिको बैठक बस्दै, विज्ञ र निजी क्षेत्रसँग छलफल",
-          "link": "https://www.onlinekhabar.com/2026/12/2080599/special-committee-on-bhotekoshi-and-kaligandaki-corridor-disasters-meeting-discussions-with-experts-and-private-sector",
-          "pubDate": "Sun, 20 Dec 2026 00:37:07 +0000"
-        },
-        {
-          "title": "बाढी प्रभावित क्षेत्रमा गृहमन्त्री, भने– थप राहत उपलब्ध गराउन सरकार तयार छ",
-          "link": "https://www.onlinekhabar.com/2026/12/2080578/home-minister-in-flood-affected-areas-says-government-ready-to-provide-additional-relief",
-          "pubDate": "Sat, 19 Dec 2026 15:43:54 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "rising-nepal",
@@ -270,7 +249,13 @@
       "url": "https://kathmandupost.com/rss",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "Weary of relief camps, flood survivors have returned to their ruined neighbourhood",
+          "link": "https://kathmandupost.com/national/2026/12/21/weary-of-relief-camps-flood-survivors-have-returned-to-their-ruined-neighbourhood",
+          "pubDate": ""
+        }
+      ]
     },
     {
       "id": "ratopati",
@@ -278,7 +263,13 @@
       "url": "https://www.ratopati.com/feed",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "एनसेल ग्राहकले आगन्तुक रिसोर्टमा बस्दा ४ हजार रुपैयाँसम्म बचत गर्न सक्ने",
+          "link": "https://www.ratopati.com/story/613172/ncell-customers-can-save-up-to-rs-4000-when-staying-at-a-visitor-resort",
+          "pubDate": "Mon, 21 Dec 2026 05:56:34 +0000"
+        }
+      ]
     },
     {
       "id": "gnews-en",
@@ -308,19 +299,24 @@
           "pubDate": "Fri, 18 Dec 2026 22:47:12 GMT"
         },
         {
+          "title": "Nepal Telecom suffers Rs 88.51 million in damages from August 26 flood - myRepublica",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYVJfOTVQZFp6Z195aW9WZmtZcGdDc3ZwcGh2cUFvVTZwTWIxVTlvRFJsSmJIbzJzdVVfMmhCc0gwazYxby1ocXlyaDhxeXo4UUdXQk1sTFB4RnNnUks1LXdSMFY1S3MtcXU3VDlKcmk3UEVWdDZxeXZwRXdJYWUwdTlHeVFmak9iWThkLVpVVHRtLWsyYVpGd05yeVpiX0Ricm1Bc0NOQmR6ZEJFTVFHR2NHVEg5dUFtak9kMFJTaDUtZw?oc=5",
+          "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
+        },
+        {
           "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1h4Y2ppQ2x1Z1lUbmVOMUVJZC1xOTlLWGJQWUdma1dtMU9TYTJfYVB2UmgxcTg4MVYtaTAtRzRBazdSeUZNeDk1M1VZWWEtb3psQldDb2cyUXRKdEp2UVBCMFlxTkFPZ2Rha2ZsVVctaGdJaHBUZlFhaXg3NHR2WGFwWVdGRWZsTlFPb3k2UkVVTm1yRl94U2ZSMTlMU1FVN3pfUlRTN2RMMUdweTM4UQ?oc=5",
           "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom’s relief and telecom services in Bhotekoshi flood-hit areas - NepaliTelecom",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRk0xdUU0QUItb2I3UnB3MHBTLXBiaThhOUZuOHlIU0JXVU8tV0xDZmpuT1FGT3M0MVJMOUFuekZkTTRVMk10VzlrTlQ3eGtvcDJvd2lfU2h0MUtKUDFvRVZDeGFDSklFWmVEekxSZkpBUFFKODJteDh6V3JBcUdGYlFFdFZKb25wOUZyNUNzZDAwVHV5UEtRT3U1V2FBTTFRUUVCY244Qm1VMXZIOVF3X3ZSWEZOZw?oc=5",
-          "pubDate": "Mon, 21 Sep 2026 07:00:00 GMT"
-        },
-        {
           "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBaY1lnQUFYcThETFBudVh1Q3piVjBnQm84c2FiSzd6UGoxYWx3M0lob2ZmN2N3ZVFyaFF0SzBuQWM4R2ZqYTY1dUZjTWQtb241U1Rld29mdEM3YTdzZGJOMGJCN29UYWpETUh4Wk1BVG1DNTJ4cmw3MzloaVlPRnJYeU1OalI5Y0hDM1pXQndibVFjd2RNUU9fMGxKTnNpcW9iSWVvbjltRWlIRS1BTWgzYTVWNVZT?oc=5",
           "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Nepal Telecom’s relief and telecom services in Bhotekoshi flood-hit areas - NepaliTelecom",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRk0xdUU0QUItb2I3UnB3MHBTLXBiaThhOUZuOHlIU0JXVU8tV0xDZmpuT1FGT3M0MVJMOUFuekZkTTRVMk10VzlrTlQ3eGtvcDJvd2lfU2h0MUtKUDFvRVZDeGFDSklFWmVEekxSZkpBUFFKODJteDh6V3JBcUdGYlFFdFZKb25wOUZyNUNzZDAwVHV5UEtRT3U1V2FBTTFRUUVCY244Qm1VMXZIOVF3X3ZSWEZOZw?oc=5",
+          "pubDate": "Mon, 21 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Mobile services restored in flood-affected areas - The Rising Nepal",
@@ -336,11 +332,6 @@
           "title": "Nepal Telecom’s damaged fibre network restored in Rasuwagadhi, Betrawati - Khabarhub",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40MUU0OF8za1RtVXRLOUtvSjhfTVBkZExaeGxPcjlsSTY0N2YtZElSd1VwdVJ1cHo2UVFNUkxscjlTa2ZwTjlIMG4tWkxBSjJEY2lfNlZpS3Q?oc=5",
           "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Nepal Telecom suffers Rs 88.51 million in damages from August 26 flood - myRepublica",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYVJfOTVQZFp6Z195aW9WZmtZcGdDc3ZwcGh2cUFvVTZwTWIxVTlvRFJsSmJIbzJzdVVfMmhCc0gwazYxby1ocXlyaDhxeXo4UUdXQk1sTFB4RnNnUks1LXdSMFY1S3MtcXU3VDlKcmk3UEVWdDZxeXZwRXdJYWUwdTlHeVFmak9iWThkLVpVVHRtLWsyYVpGd05yeVpiX0Ricm1Bc0NOQmR6ZEJFTVFHR2NHVEg5dUFtak9kMFJTaDUtZw?oc=5",
-          "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom provides over 180.2 million rupees in relief and support to Bhotekoshi flood victims. - TechPana",
