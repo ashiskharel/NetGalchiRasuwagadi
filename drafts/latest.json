@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-21T13:00",
-  "fetched_utc": "2026-12-21T07:15:36.921Z",
+  "fetched_npt": "2026-12-22T13:17",
+  "fetched_utc": "2026-12-22T07:32:10.374Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -58,8 +58,8 @@
       ]
     },
     "paths": {
-      "north": 134,
-      "south": 227,
+      "north": 139,
+      "south": 223,
       "other": 0,
       "unique": [
         {
@@ -67,7 +67,7 @@
             23764,
             23752
           ],
-          "n": 8,
+          "n": 9,
           "klass": "north"
         },
         {
@@ -210,7 +210,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-21T07:15:35.330000"
+    "latestPathTime": "2026-12-22T07:32:05.820000"
   },
   "news": [
     {
@@ -221,9 +221,19 @@
       "ok": true,
       "items": [
         {
-          "title": "Opposition to take floods, ordinances and Devanganj incident to Parliament",
-          "link": "https://english.onlinekhabar.com/opposition-to-take-floods-parliament.html",
-          "pubDate": "Mon, 21 Dec 2026 06:39:00 +0000"
+          "title": "Government has failed to heed inflation and flood victims, says Khushbu Oli",
+          "link": "https://english.onlinekhabar.com/government-has-failed-khushbu-oli.html",
+          "pubDate": "Tue, 22 Dec 2026 07:02:02 +0000"
+        },
+        {
+          "title": "78 flood-affected families to receive housing and livelihood grants in Gorkha",
+          "link": "https://english.onlinekhabar.com/78-flood-affected-families-to-receive-housing-and-livelihood-grants-in-gorkha.html",
+          "pubDate": "Tue, 22 Dec 2026 06:50:42 +0000"
+        },
+        {
+          "title": "Nepal Telecom announces 32 percent cash dividend, calls AGM",
+          "link": "https://english.onlinekhabar.com/nepal-telecom-announces-dividend.html",
+          "pubDate": "Tue, 22 Dec 2026 05:57:05 +0000"
         }
       ]
     },
@@ -233,7 +243,18 @@
       "url": "https://www.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "महँगी र बाढीपीडितप्रति सरकारको ध्यान जान सकेन : खुश्बु ओली",
+          "link": "https://www.onlinekhabar.com/2026/12/2082126/governments-attention-to-inflation-and-flood-victims-has-been-lacking-khushbu-oli",
+          "pubDate": "Tue, 22 Dec 2026 06:49:27 +0000"
+        },
+        {
+          "title": "नेपाल टेलिकमको नगद लाभांश घोषणा, साधारणसभा आह्वान",
+          "link": "https://www.onlinekhabar.com/2026/12/2082069/nepal-telecom-announces-cash-dividend-calls-for-general-meeting",
+          "pubDate": "Tue, 22 Dec 2026 05:22:02 +0000"
+        }
+      ]
     },
     {
       "id": "rising-nepal",
@@ -241,7 +262,13 @@
       "url": "https://risingnepaldaily.com/rss",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "Indonesia seeds clouds hoping to limit floods, landslides",
+          "link": "https://risingnepaldaily.com/news/90057",
+          "pubDate": "Tue, 22 Dec 2026 10:43:17 +0545"
+        }
+      ]
     },
     {
       "id": "kathmandu-post",
@@ -251,8 +278,13 @@
       "ok": true,
       "items": [
         {
-          "title": "Weary of relief camps, flood survivors have returned to their ruined neighbourhood",
-          "link": "https://kathmandupost.com/national/2026/12/21/weary-of-relief-camps-flood-survivors-have-returned-to-their-ruined-neighbourhood",
+          "title": "Bhotekoshi flood survivors need a resettlement deadline before winter deepens",
+          "link": "https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens",
+          "pubDate": ""
+        },
+        {
+          "title": "DNA tests help identify 54 Bhotekoshi victims",
+          "link": "https://kathmandupost.com/health/2026/12/21/dna-tests-help-identify-54-bhotekoshi-victims",
           "pubDate": ""
         }
       ]
@@ -263,13 +295,7 @@
       "url": "https://www.ratopati.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "एनसेल ग्राहकले आगन्तुक रिसोर्टमा बस्दा ४ हजार रुपैयाँसम्म बचत गर्न सक्ने",
-          "link": "https://www.ratopati.com/story/613172/ncell-customers-can-save-up-to-rs-4000-when-staying-at-a-visitor-resort",
-          "pubDate": "Mon, 21 Dec 2026 05:56:34 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "gnews-en",

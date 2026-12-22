@@ -1,4 +1,4 @@
-# Restoration draft — 2026-12-21T13:00 NPT
+# Restoration draft — 2026-12-22T13:17 NPT
 
 Machine fetch only. **Do not copy into `snapshot.json` without a named public source.**
 
@@ -11,12 +11,12 @@ Machine fetch only. **Do not copy into `snapshot.json` without a named public so
 - Prefix: `202.70.64.0/19`
 - Upstreams (left): AS23764, AS6453, AS9498
 - Customers (right): AS131341, AS136794, AS139022, AS14789, AS45353, AS58456
-- Path observations: north 134 · south 227 · other 0
-- Latest path confirm: 2026-12-21T07:15:35.330000 UTC
+- Path observations: north 139 · south 223 · other 0
+- Latest path confirm: 2026-12-22T07:32:05.820000 UTC
 
 Distinct AS paths (prepending stripped, top 16):
 
-- `AS23764 → AS23752` ×8 (north)
+- `AS23764 → AS23752` ×9 (north)
 - `AS8218 → AS23764 → AS23752` ×6 (north)
 - `AS24482 → AS9498 → AS23752` ×6 (south)
 - `AS6461 → AS9498 → AS23752` ×5 (south)
@@ -36,19 +36,23 @@ Distinct AS paths (prepending stripped, top 16):
 ## News headlines (publisher RSS; Google News is optional and often blocked from Actions)
 
 ### onlinekhabar-en (en)
-- [Opposition to take floods, ordinances and Devanganj incident to Parliament](https://english.onlinekhabar.com/opposition-to-take-floods-parliament.html) — Mon, 21 Dec 2026 06:39:00 +0000
+- [Government has failed to heed inflation and flood victims, says Khushbu Oli](https://english.onlinekhabar.com/government-has-failed-khushbu-oli.html) — Tue, 22 Dec 2026 07:02:02 +0000
+- [78 flood-affected families to receive housing and livelihood grants in Gorkha](https://english.onlinekhabar.com/78-flood-affected-families-to-receive-housing-and-livelihood-grants-in-gorkha.html) — Tue, 22 Dec 2026 06:50:42 +0000
+- [Nepal Telecom announces 32 percent cash dividend, calls AGM](https://english.onlinekhabar.com/nepal-telecom-announces-dividend.html) — Tue, 22 Dec 2026 05:57:05 +0000
 
 ### onlinekhabar-ne (ne)
-No items.
+- [महँगी र बाढीपीडितप्रति सरकारको ध्यान जान सकेन : खुश्बु ओली](https://www.onlinekhabar.com/2026/12/2082126/governments-attention-to-inflation-and-flood-victims-has-been-lacking-khushbu-oli) — Tue, 22 Dec 2026 06:49:27 +0000
+- [नेपाल टेलिकमको नगद लाभांश घोषणा, साधारणसभा आह्वान](https://www.onlinekhabar.com/2026/12/2082069/nepal-telecom-announces-cash-dividend-calls-for-general-meeting) — Tue, 22 Dec 2026 05:22:02 +0000
 
 ### rising-nepal (en)
-No items.
+- [Indonesia seeds clouds hoping to limit floods, landslides](https://risingnepaldaily.com/news/90057) — Tue, 22 Dec 2026 10:43:17 +0545
 
 ### kathmandu-post (en)
-- [Weary of relief camps, flood survivors have returned to their ruined neighbourhood](https://kathmandupost.com/national/2026/12/21/weary-of-relief-camps-flood-survivors-have-returned-to-their-ruined-neighbourhood) — 
+- [Bhotekoshi flood survivors need a resettlement deadline before winter deepens](https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens) — 
+- [DNA tests help identify 54 Bhotekoshi victims](https://kathmandupost.com/health/2026/12/21/dna-tests-help-identify-54-bhotekoshi-victims) — 
 
 ### ratopati (ne)
-- [एनसेल ग्राहकले आगन्तुक रिसोर्टमा बस्दा ४ हजार रुपैयाँसम्म बचत गर्न सक्ने](https://www.ratopati.com/story/613172/ncell-customers-can-save-up-to-rs-4000-when-staying-at-a-visitor-resort) — Mon, 21 Dec 2026 05:56:34 +0000
+No items.
 
 ### gnews-en (en)
 - [Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUldkSTl0Sm56S0o0elBPeUZsRmZra1NWM1JWSnlNZ1NIemlLLVdVazlYbTBtZzFMeWVmazYzSktyZlFpVnVQUHdFblFha1hiZHU2d2FmWVM1VU9ocnhhOUdDeHVSOERWRmVOanFKWnRQRWlWeVgzZ19ET0YybUx1UWJqV29OYklsTTd0WQ?oc=5) — Fri, 18 Dec 2026 20:14:44 GMT
