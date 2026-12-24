@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-23T12:58",
-  "fetched_utc": "2026-12-23T07:14:02.691Z",
+  "fetched_npt": "2026-12-24T13:10",
+  "fetched_utc": "2026-12-24T07:26:02.390Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -58,8 +58,8 @@
       ]
     },
     "paths": {
-      "north": 140,
-      "south": 223,
+      "north": 129,
+      "south": 233,
       "other": 0,
       "unique": [
         {
@@ -67,7 +67,7 @@
             23764,
             23752
           ],
-          "n": 9,
+          "n": 8,
           "klass": "north"
         },
         {
@@ -210,7 +210,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-23T07:13:59.680000"
+    "latestPathTime": "2026-12-24T07:25:59.480000"
   },
   "news": [
     {
@@ -219,13 +219,7 @@
       "url": "https://english.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "Nuwakot CDO says permanent resettlement of flood victims could take up to 18 months",
-          "link": "https://english.onlinekhabar.com/nuwakot-cdo-says-permanent-resettlement-of-flood-victims-could-take-up-to-18-months.html",
-          "pubDate": "Wed, 23 Dec 2026 05:07:31 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "onlinekhabar-ne",
@@ -235,9 +229,29 @@
       "ok": true,
       "items": [
         {
-          "title": "नुवाकोटका सीडीओ भन्छन्– ‘बाढीपीडितको स्थायी पुन:स्थापनामा डेढ वर्ष लाग्न सक्छ’",
-          "link": "https://www.onlinekhabar.com/2026/12/2082695/nuwakot-cdo-says-permanent-rehabilitation-of-flood-victims-may-take-one-and-a-half-years",
-          "pubDate": "Wed, 23 Dec 2026 04:26:01 +0000"
+          "title": "रास्वपाको विदेशस्थित संगठनको केन्द्रलाई पत्र : एनआरएनए आईसीसीको दर्ता खारेज गराउनू",
+          "link": "https://www.onlinekhabar.com/2026/12/2083648/letter-to-the-center-of-the-rsvps-overseas-organization-get-the-registration-of-nrna-icc-cancelled",
+          "pubDate": "Thu, 24 Dec 2026 07:04:37 +0000"
+        },
+        {
+          "title": "भोटेकोशी–त्रिशूली बाढी : पुनर्निर्माणमा पुरानै गल्ती नदोहोर्‍याउन सांसद राईको आग्रह",
+          "link": "https://www.onlinekhabar.com/2026/12/2083644/bhotekoshi-trishuli-floods-mp-rai-urges-not-to-repeat-old-mistakes-in-reconstruction",
+          "pubDate": "Thu, 24 Dec 2026 06:55:32 +0000"
+        },
+        {
+          "title": "स्याफ्रुबेंसी–रसुवागढी सडकको ट्र्याक ७ दिनभित्र खोल्ने विभागको तयारी",
+          "link": "https://www.onlinekhabar.com/2026/12/2083574/department-prepares-to-open-syafrubensi-rasuwagadhi-road-track-within-7-days",
+          "pubDate": "Thu, 24 Dec 2026 05:39:04 +0000"
+        },
+        {
+          "title": "भोटेकोशी बाढी : राहत तथा पुनर्निर्माणका लागि २ खर्ब ४० अर्बको योजना अर्थ मन्त्रालयमा",
+          "link": "https://www.onlinekhabar.com/2026/12/2083542/bhotekoshi-flood-ministry-of-finance-plans-rs-240-billion-for-relief-and-reconstruction",
+          "pubDate": "Thu, 24 Dec 2026 04:28:20 +0000"
+        },
+        {
+          "title": "भोटेकोशीमा बगेका २४ शवको पहिचान, बुझ्न आउन चितवन प्रशासनको आग्रह",
+          "link": "https://www.onlinekhabar.com/2026/12/2083496/chitwan-administration-urges-people-to-identify-24-bodies-washed-away-in-bhotekoshi",
+          "pubDate": "Thu, 24 Dec 2026 02:59:18 +0000"
         }
       ]
     },
@@ -247,7 +261,13 @@
       "url": "https://risingnepaldaily.com/rss",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "Bhotekoshi mudslide: Officials to handover 13 dead bodies recovered in Chitwan",
+          "link": "https://risingnepaldaily.com/news/90158",
+          "pubDate": "Thu, 24 Dec 2026 11:03:31 +0545"
+        }
+      ]
     },
     {
       "id": "kathmandu-post",
@@ -257,18 +277,28 @@
       "ok": true,
       "items": [
         {
-          "title": "Bhotekoshi flood survivors evicted from temporary shelter in Nuwakot",
-          "link": "https://kathmandupost.com/national/2026/12/23/bhotekoshi-flood-survivors-evicted-from-temporary-shelter-in-nuwakot",
+          "title": "Flood-hit pipeline leaves thousands in Bidur without regular water supply",
+          "link": "https://kathmandupost.com/province-no-3/2026/12/24/flood-hit-pipeline-leaves-thousands-in-bidur-without-regular-water-supply",
           "pubDate": ""
         },
         {
-          "title": "Billions sit in relief funds as flood survivors endure winter in tents",
-          "link": "https://kathmandupost.com/national/2026/12/23/billions-sit-in-relief-funds-as-flood-survivors-endure-winter-in-tents",
+          "title": "China ‘committed’ to Kerung-Kathmandu railway despite Bhotekoshi floods",
+          "link": "https://kathmandupost.com/national/2026/12/24/china-committed-to-kerung-kathmandu-railway-despite-bhotekoshi-floods",
           "pubDate": ""
         },
         {
-          "title": "Cabinet approves use of government and NEA land to resettle flood-displaced families",
-          "link": "https://kathmandupost.com/national/2026/12/22/cabinet-approves-use-of-government-and-nea-land-to-resettle-flood-displaced-families",
+          "title": "Opposition motion censures government over flood rehabilitation failures",
+          "link": "https://kathmandupost.com/national/2026/12/23/opposition-motion-censures-government-over-flood-rehabilitation-failures",
+          "pubDate": ""
+        },
+        {
+          "title": "Opposition takes government to task over flood recovery",
+          "link": "https://kathmandupost.com/national/2026/12/23/opposition-takes-government-to-task-over-flood-recovery",
+          "pubDate": ""
+        },
+        {
+          "title": "India coal mine recovery stalls as flooded tunnels pose fresh challenge",
+          "link": "https://kathmandupost.com/world/2026/12/23/india-coal-mine-recovery-stalls-as-flooded-tunnels-pose-fresh-challenge",
           "pubDate": ""
         }
       ]
@@ -281,9 +311,39 @@
       "ok": true,
       "items": [
         {
-          "title": "भोटेकोशी र गण्डकी क्षेत्रको विपद् व्यवस्थापन तथा पुनर्निर्माणबारे संसद्‍मा सङ्कल्प प्रस्ताव",
-          "link": "https://www.ratopati.com/story/613640/resolution-proposed-in-parliament-on-disaster-management-and-reconstruction-in-the-bhotekoshi-and-gandaki-regions",
-          "pubDate": "Wed, 23 Dec 2026 05:43:03 +0000"
+          "title": "बाढी प्रभावित क्षेत्रमा वैज्ञानिक र व्यावहारिक पुनर्निर्माण गर्न सांसद राईको आग्रह",
+          "link": "https://www.ratopati.com/story/613915/mp-rai-urges-scientific-and-practical-reconstruction-in-flood-affected-areas",
+          "pubDate": "Thu, 24 Dec 2026 07:17:52 +0000"
+        },
+        {
+          "title": "रसुवा, नुवाकोट र धादिङमा ३ हजार २७९ रोपनी सुरक्षित जग्गा पहिचान",
+          "link": "https://www.ratopati.com/story/613913/3279-ropanis-of-protected-land-identified-in-rasuwa-nuwakot-and-dhading",
+          "pubDate": "Thu, 24 Dec 2026 07:11:50 +0000"
+        },
+        {
+          "title": "भोटेकोशी विपद् प्रभावितको दीर्घकालीन पुनर्स्थापनामा आर्थिक गतिविधि र रोजगारी जोड्न अर्थसचिवको जोड",
+          "link": "https://www.ratopati.com/story/613911/finance-secretary-stresses-linking-economic-activity-and-employment-to-long-term-rehabilitation-of-bhotekoshi-disaster-victims",
+          "pubDate": "Thu, 24 Dec 2026 07:02:53 +0000"
+        },
+        {
+          "title": "भोटेकोशी–त्रिशूली बाढी प्रभावितलाई २८ करोड ५३ लाख राहत निकासा : गृह मन्त्रालय",
+          "link": "https://www.ratopati.com/story/613909/relief-released-for-bhotekoshi-trishuli-flood-victims-ministry-of-home-affairs",
+          "pubDate": "Thu, 24 Dec 2026 06:58:57 +0000"
+        },
+        {
+          "title": "टिमुरे–गल्छी करिडोरलाई आर्थिक, कृषि र पर्यटन केन्द्रका रूपमा विकास गरिने",
+          "link": "https://www.ratopati.com/story/613908/timure-galchhi-corridor-to-be-developed-as-an-economic-agricultural-and-tourism-hub",
+          "pubDate": "Thu, 24 Dec 2026 06:58:27 +0000"
+        },
+        {
+          "title": "बाढी प्रभावित क्षेत्रको पुनर्निर्माण : २ खर्ब ४० अर्बका ६५८ परियोजना स्वीकृतिका लागि अर्थ मन्त्रालयमा",
+          "link": "https://www.ratopati.com/story/613906/reconstruction-of-flood-affected-areas-658-projects-worth-rs-240-billion-submitted-to-the-ministry-of-finance-for-approval",
+          "pubDate": "Thu, 24 Dec 2026 06:49:16 +0000"
+        },
+        {
+          "title": "स्याफ्रुबेसी–रसुवागढी सडकखण्डको बाँकी ट्रयाक सात दिनभित्र खोल्ने तयारी",
+          "link": "https://www.ratopati.com/story/613904/preparations-to-open-remaining-tracks-of-syafrubesi-rasuwagadhi-road-section-within-seven-days",
+          "pubDate": "Thu, 24 Dec 2026 06:44:57 +0000"
         }
       ]
     },
@@ -330,14 +390,9 @@
           "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom contributes Rs 100 million to PM Natural Disaster Relief Fund - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnp0bzdfRURUa2toTEFXNENwb3ZWVHBjUlp4UHQySE0yOWM1ZW83Vl82Rm1yMS1IM2lMUVp3em43aHFNWm0tYmo5d2ZXUnVJWEFBN1B6TWF0NnU3amNqSXd6cXV5ZDk0ZGtHMFU0aDRiV1RQZU44MkFMdFFhTHFPbzJqY1pxT1Z6LVZiRzM5WEtxSktEeEd4ZF81d0NXQ1VDSXg4VDZJYnhWMFlzdDJTUGZpbEhvQQ?oc=5",
-          "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Nepal Telecom provides over 180.2 million rupees in relief and support to Bhotekoshi flood victims. - TechPana",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb1IxQ3JWVkF2Tk9nTTZWY3ppcEJ2MWJvLVQ0RDU5RHU3TnhiN3dRSzFIdkRCeFd4SkNPa2h1VjlTcGtMMFN5YUFqQWhWTVVmandZaDJfaVgwdGNoRnJnOXR2Q2FOUzd1cWV4MVJ0dXBsaE8tRloteklUSUg2dTh2cU9iTE1PNWhxWjhNQ1dWcGRrajEzU1VybmpBT29qWk9adFE?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 22:47:48 GMT"
+          "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm1RZjVyN3FucklXaTg0MHRUS29kUmJ5d1VmTGZxaGNuRm93SVZhcmRNNVJwc0t0XzQ0N2dmeGFIT19GUXFsNkdRNllwTmw1enIwOFZ1TjdwZ2VBOVllaUtwZUZjWGFfNDNsME5MMldxdURmOTI4OTJPWFNVc3k3TzdmMUtFLVZMd0s0VWdfMVFXTjJ6dS1tWU5UR2g2amtIbWo2VF9XWm1SdURhb25ZbXR2OE9zd0c1X1pqbnBiQQ?oc=5",
+          "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Nepal Telecom Services Disrupted by Flood Damage in Rasuwa and Nuwakot - Ratopati",
@@ -348,6 +403,11 @@
           "title": "Mobile services restored in flood-affected areas - The Rising Nepal",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13ckNCOGRZdmJ4a0NVakxoQVhULUVvelN6S1lBZDd4MWpRSGhscHIxSDZ6RE51dnZpUC1DeThMSWx3X2tWajh4ZGlUWHB1cm5h?oc=5",
           "pubDate": "Sat, 29 Aug 2026 00:40:00 GMT"
+        },
+        {
+          "title": "Nepal Telecom provides over 180.2 million rupees in relief and support to Bhotekoshi flood victims. - TechPana",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb1IxQ3JWVkF2Tk9nTTZWY3ppcEJ2MWJvLVQ0RDU5RHU3TnhiN3dRSzFIdkRCeFd4SkNPa2h1VjlTcGtMMFN5YUFqQWhWTVVmandZaDJfaVgwdGNoRnJnOXR2Q2FOUzd1cWV4MVJ0dXBsaE8tRloteklUSUg2dTh2cU9iTE1PNWhxWjhNQ1dWcGRrajEzU1VybmpBT29qWk9adFE?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 22:47:48 GMT"
         },
         {
           "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
