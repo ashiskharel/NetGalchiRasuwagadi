@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-25T13:24",
-  "fetched_utc": "2026-12-25T07:40:06.310Z",
+  "fetched_npt": "2026-12-26T13:00",
+  "fetched_utc": "2026-12-26T07:15:54.251Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -58,30 +58,22 @@
       ]
     },
     "paths": {
-      "north": 139,
-      "south": 224,
+      "north": 0,
+      "south": 344,
       "other": 0,
       "unique": [
         {
           "hops": [
-            23764,
+            24482,
+            9498,
             23752
           ],
-          "n": 9,
-          "klass": "north"
+          "n": 10,
+          "klass": "south"
         },
         {
           "hops": [
             8218,
-            23764,
-            23752
-          ],
-          "n": 6,
-          "klass": "north"
-        },
-        {
-          "hops": [
-            24482,
             9498,
             23752
           ],
@@ -99,17 +91,26 @@
         },
         {
           "hops": [
-            24482,
-            23764,
+            13030,
+            9498,
             23752
           ],
-          "n": 5,
-          "klass": "north"
+          "n": 4,
+          "klass": "south"
         },
         {
           "hops": [
             9002,
             6453,
+            23752
+          ],
+          "n": 4,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            12779,
+            9498,
             23752
           ],
           "n": 4,
@@ -146,11 +147,11 @@
         {
           "hops": [
             2914,
-            23764,
+            9498,
             23752
           ],
           "n": 3,
-          "klass": "north"
+          "klass": "south"
         },
         {
           "hops": [
@@ -160,15 +161,6 @@
           ],
           "n": 3,
           "klass": "south"
-        },
-        {
-          "hops": [
-            12779,
-            23764,
-            23752
-          ],
-          "n": 3,
-          "klass": "north"
         },
         {
           "hops": [
@@ -190,12 +182,21 @@
         },
         {
           "hops": [
-            49544,
-            23764,
+            271253,
+            9498,
             23752
           ],
           "n": 3,
-          "klass": "north"
+          "klass": "south"
+        },
+        {
+          "hops": [
+            49544,
+            9498,
+            23752
+          ],
+          "n": 3,
+          "klass": "south"
         },
         {
           "hops": [
@@ -210,7 +211,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-25T07:40:04.920000"
+    "latestPathTime": "2026-12-26T07:15:52.580000"
   },
   "news": [
     {
@@ -219,7 +220,13 @@
       "url": "https://english.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "Flood-hit Chinakhet stream in Myagdi restored to its original course",
+          "link": "https://english.onlinekhabar.com/flood-hit-chinakhet-stream-in-myagdi-restored-to-its-original-course.html",
+          "pubDate": "Fri, 25 Dec 2026 08:12:32 +0000"
+        }
+      ]
     },
     {
       "id": "onlinekhabar-ne",
@@ -229,14 +236,14 @@
       "ok": true,
       "items": [
         {
-          "title": "बाढीपछिको पुनर्निर्माण र पुनर्स्थापनाका लागि साढे दुई खर्ब रुपैयाँको स्रोत सुनिश्चित",
-          "link": "https://www.onlinekhabar.com/2026/12/2084291/resources-of-rs-2-5-trillion-secured-for-post-flood-reconstruction-and-rehabilitation",
-          "pubDate": "Fri, 25 Dec 2026 06:45:19 +0000"
+          "title": "शिक्षामन्त्रीले हटाए गेटा विश्वविद्यालयका उपकुलपति र रजिस्ट्रार",
+          "link": "https://www.onlinekhabar.com/2026/12/2084782/education-minister-removes-vice-chancellor-and-registrar-of-geta-university",
+          "pubDate": "Sat, 26 Dec 2026 04:48:08 +0000"
         },
         {
-          "title": "कंगोमा बाढीले ११५ जनाको मृत्यु, १२ जना बेपत्ता",
-          "link": "https://www.onlinekhabar.com/2026/12/2084203/floods-in-congo-leave-115-dead-12-missing",
-          "pubDate": "Fri, 25 Dec 2026 02:36:53 +0000"
+          "title": "बाढीपीडितका लागि दिएको रकम फिर्ता माग्दै दक्षिण कोरियाबाट सरकारलाई निवेदन",
+          "link": "https://www.onlinekhabar.com/2026/12/2084748/south-korea-petitions-government-seeking-refund-of-funds-given-to-flood-victims",
+          "pubDate": "Sat, 26 Dec 2026 03:37:04 +0000"
         }
       ]
     },
@@ -246,18 +253,7 @@
       "url": "https://risingnepaldaily.com/rss",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "13 bodies of Bhotekoshi flood  victims handed over",
-          "link": "https://risingnepaldaily.com/news/90200",
-          "pubDate": "Fri, 25 Dec 2026 10:56:39 +0545"
-        },
-        {
-          "title": "Farmland Recovery After Bhotekoshi Flood",
-          "link": "https://risingnepaldaily.com/news/90207",
-          "pubDate": "Fri, 25 Dec 2026 10:06:44 +0545"
-        }
-      ]
+      "items": []
     },
     {
       "id": "kathmandu-post",
@@ -275,16 +271,6 @@
           "title": "Gokarneshwar Municipality to build hostel for children orphaned by floods",
           "link": "https://kathmandupost.com/national/2026/12/25/gokarneshwar-municipality-to-build-hostel-for-children-orphaned-by-floods",
           "pubDate": ""
-        },
-        {
-          "title": "Flood-hit pipeline leaves thousands in Bidur without regular water supply",
-          "link": "https://kathmandupost.com/province-no-3/2026/12/24/flood-hit-pipeline-leaves-thousands-in-bidur-without-regular-water-supply",
-          "pubDate": ""
-        },
-        {
-          "title": "China ‘committed’ to Kerung-Kathmandu railway despite Bhotekoshi floods",
-          "link": "https://kathmandupost.com/national/2026/12/24/china-committed-to-kerung-kathmandu-railway-despite-bhotekoshi-floods",
-          "pubDate": ""
         }
       ]
     },
@@ -294,18 +280,7 @@
       "url": "https://www.ratopati.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "भोटेकोशी बाढीका बेपत्ताका परिवारलाई लुम्बिनी सरकारको २ करोड २३ लाख राहत",
-          "link": "https://www.ratopati.com/story/614102/lumbini-government-provides-rs-223-million-relief-to-families-of-those-missing-in-bhotekoshi-floods",
-          "pubDate": "Fri, 25 Dec 2026 05:52:19 +0000"
-        },
-        {
-          "title": "भोटेकोशी बाढीमा बेपत्ता झापाका ११ जना मृत घोषित",
-          "link": "https://www.ratopati.com/story/614096/11-people-from-jhapa-missing-in-bhotekoshi-flood-declared-dead",
-          "pubDate": "Fri, 25 Dec 2026 05:29:33 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "gnews-en",
@@ -325,11 +300,6 @@
           "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUldkSTl0Sm56S0o0elBPeUZsRmZra1NWM1JWSnlNZ1NIemlLLVdVazlYbTBtZzFMeWVmazYzSktyZlFpVnVQUHdFblFha1hiZHU2d2FmWVM1VU9ocnhhOUdDeHVSOERWRmVOanFKWnRQRWlWeVgzZ19ET0YybUx1UWJqV29OYklsTTd0WQ?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 20:14:44 GMT"
-        },
-        {
           "title": "Nepal Telecom reports NPR 88 million in infrastructure damage following Bhotekoshi floods - Telecompaper",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQm1IaEpqdzRtVnJCTGRuU1hOT3RvQ2tLcG9qX2dkQnloYjc2LUtwQTFKc0NIQlNTZ0xERlVrbnQ1Tm1XNzdYNjUwSlNoOVpIeHlLd0ExbEJBQVlEQVR5UGtFbDh5SnoxTXhQSW0yZjZqU0RublhSTm9mTlhmV1VIS2Q3TkNLWDhqTkVpSVdaZTdMZW53R2p6eWRjdEE2Rm45SGtWbGYta0dpWUwwNDBmNVZubGxkSEQydDVzcC1YWWRWT0l1cklqMVlKeWw?oc=5",
           "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT"
@@ -345,16 +315,6 @@
           "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom’s relief and telecom services in Bhotekoshi flood-hit areas - NepaliTelecom",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRk0xdUU0QUItb2I3UnB3MHBTLXBiaThhOUZuOHlIU0JXVU8tV0xDZmpuT1FGT3M0MVJMOUFuekZkTTRVMk10VzlrTlQ3eGtvcDJvd2lfU2h0MUtKUDFvRVZDeGFDSklFWmVEekxSZkpBUFFKODJteDh6V3JBcUdGYlFFdFZKb25wOUZyNUNzZDAwVHV5UEtRT3U1V2FBTTFRUUVCY244Qm1VMXZIOVF3X3ZSWEZOZw?oc=5",
-          "pubDate": "Mon, 21 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBaY1lnQUFYcThETFBudVh1Q3piVjBnQm84c2FiSzd6UGoxYWx3M0lob2ZmN2N3ZVFyaFF0SzBuQWM4R2ZqYTY1dUZjTWQtb241U1Rld29mdEM3YTdzZGJOMGJCN29UYWpETUh4Wk1BVG1DNTJ4cmw3MzloaVlPRnJYeU1OalI5Y0hDM1pXQndibVFjd2RNUU9fMGxKTnNpcW9iSWVvbjltRWlIRS1BTWgzYTVWNVZT?oc=5",
-          "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
-        },
-        {
           "title": "Mobile services restored in flood-affected areas - The Rising Nepal",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13ckNCOGRZdmJ4a0NVakxoQVhULUVvelN6S1lBZDd4MWpRSGhscHIxSDZ6RE51dnZpUC1DeThMSWx3X2tWajh4ZGlUWHB1cm5h?oc=5",
           "pubDate": "Sat, 29 Aug 2026 00:40:00 GMT"
@@ -365,14 +325,29 @@
           "pubDate": "Wed, 26 Aug 2026 06:16:07 GMT"
         },
         {
+          "title": "Nepal Telecom Offers Free Voice, Data Until Further Notice for Rasuwa Flood-Hit Areas - NepaliTelecom",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZzdCMnMyX1NRV1VHUjRZNG52T3JzVVE5aUVSQ2FMcVpTaVRRX2xNVmxRV0xodU9iejl1MzUzVjhZTlR3THhEYk5aZ0pmZjVERG10Zk5LTnRwVUhEYk5ENmhnbXlYeHEzWFJwVlFnaWxVeUJyRnZiOGUwblgxb1BVajNCcElMNU1DX3c5QnpjWjlqdzFwVnZYMHdINXZPZnFxTUlGRVVSZXdOYkktMm1kaWJ2X2FuT01sZWduVXlvT2g?oc=5",
+          "pubDate": "Sun, 30 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm1RZjVyN3FucklXaTg0MHRUS29kUmJ5d1VmTGZxaGNuRm93SVZhcmRNNVJwc0t0XzQ0N2dmeGFIT19GUXFsNkdRNllwTmw1enIwOFZ1TjdwZ2VBOVllaUtwZUZjWGFfNDNsME5MMldxdURmOTI4OTJPWFNVc3k3TzdmMUtFLVZMd0s0VWdfMVFXTjJ6dS1tWU5UR2g2amtIbWo2VF9XWm1SdURhb25ZbXR2OE9zd0c1X1pqbnBiQQ?oc=5",
+          "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
+        },
+        {
           "title": "87 telecom towers disrupted in Rasuwa, Nuwakot and Dhading after flood - OnlineKhabar English News",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tUTIxNEpwTF9VRmctbjdyS1I0SzBCNjZnMmNiNFhlMHo3T3dUUFVVNUhLenhWTUZIcXNfdkd0NEVid2pHRlE5T1FITVdrWURDYVZ5UGhYdmNBWk01VERpSlJFNTktVHRhYUR4cmtsc01RVTJjTnZ3cQ?oc=5",
           "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
         },
         {
-          "title": "Nepal Telecom restores two-thirds of FTTH lines affected by Bhotekoshi flood - TechPana",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGVqOHlXZURYODYzTU4tQmViODNpUm1GOVA5MV90S2diLUd2SDVTUVpHRi1QZjE1QU0tUk05Zno2TnNHZzJ3aTlmV3U0NnhkeGk3UHFpUmREUzVQWC0zNkF3OWQ5Vl9mV1F1eUJkbVVINnoyNGVNT2QzNnlRcHhFcXNOeWhzQ2hSa3dyX3RNdWRFUQ?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 22:47:12 GMT"
+          "title": "Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUldkSTl0Sm56S0o0elBPeUZsRmZra1NWM1JWSnlNZ1NIemlLLVdVazlYbTBtZzFMeWVmazYzSktyZlFpVnVQUHdFblFha1hiZHU2d2FmWVM1VU9ocnhhOUdDeHVSOERWRmVOanFKWnRQRWlWeVgzZ19ET0YybUx1UWJqV29OYklsTTd0WQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 20:14:44 GMT"
+        },
+        {
+          "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBaY1lnQUFYcThETFBudVh1Q3piVjBnQm84c2FiSzd6UGoxYWx3M0lob2ZmN2N3ZVFyaFF0SzBuQWM4R2ZqYTY1dUZjTWQtb241U1Rld29mdEM3YTdzZGJOMGJCN29UYWpETUh4Wk1BVG1DNTJ4cmw3MzloaVlPRnJYeU1OalI5Y0hDM1pXQndibVFjd2RNUU9fMGxKTnNpcW9iSWVvbjltRWlIRS1BTWgzYTVWNVZT?oc=5",
+          "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
         }
       ]
     }
