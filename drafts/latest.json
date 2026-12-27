@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-26T13:00",
-  "fetched_utc": "2026-12-26T07:15:54.251Z",
+  "fetched_npt": "2026-12-27T12:57",
+  "fetched_utc": "2026-12-27T07:12:59.293Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -53,13 +53,12 @@
         136794,
         139022,
         14789,
-        45353,
-        58456
+        45353
       ]
     },
     "paths": {
       "north": 0,
-      "south": 344,
+      "south": 345,
       "other": 0,
       "unique": [
         {
@@ -83,6 +82,15 @@
         {
           "hops": [
             6461,
+            9498,
+            23752
+          ],
+          "n": 5,
+          "klass": "south"
+        },
+        {
+          "hops": [
+            199524,
             9498,
             23752
           ],
@@ -119,15 +127,6 @@
         {
           "hops": [
             14840,
-            9498,
-            23752
-          ],
-          "n": 4,
-          "klass": "south"
-        },
-        {
-          "hops": [
-            199524,
             9498,
             23752
           ],
@@ -211,7 +210,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-26T07:15:52.580000"
+    "latestPathTime": "2026-12-27T07:12:53.400000"
   },
   "news": [
     {
@@ -220,13 +219,7 @@
       "url": "https://english.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "Flood-hit Chinakhet stream in Myagdi restored to its original course",
-          "link": "https://english.onlinekhabar.com/flood-hit-chinakhet-stream-in-myagdi-restored-to-its-original-course.html",
-          "pubDate": "Fri, 25 Dec 2026 08:12:32 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "onlinekhabar-ne",
@@ -236,14 +229,14 @@
       "ok": true,
       "items": [
         {
-          "title": "शिक्षामन्त्रीले हटाए गेटा विश्वविद्यालयका उपकुलपति र रजिस्ट्रार",
-          "link": "https://www.onlinekhabar.com/2026/12/2084782/education-minister-removes-vice-chancellor-and-registrar-of-geta-university",
-          "pubDate": "Sat, 26 Dec 2026 04:48:08 +0000"
+          "title": "बाढीपीडित बस्तीमा पानी : अस्थायी राहत, दिगो समाधानको प्रतीक्षा",
+          "link": "https://www.onlinekhabar.com/2026/12/2085303/water-in-flood-affected-settlements-temporary-relief-waiting-for-a-lasting-solution",
+          "pubDate": "Sun, 27 Dec 2026 06:51:41 +0000"
         },
         {
-          "title": "बाढीपीडितका लागि दिएको रकम फिर्ता माग्दै दक्षिण कोरियाबाट सरकारलाई निवेदन",
-          "link": "https://www.onlinekhabar.com/2026/12/2084748/south-korea-petitions-government-seeking-refund-of-funds-given-to-flood-victims",
-          "pubDate": "Sat, 26 Dec 2026 03:37:04 +0000"
+          "title": "वैशाखयता भोटेकोसी बाढीबाहेक विपद्का घटनामा ४२८ जनाको मृत्यु",
+          "link": "https://www.onlinekhabar.com/2026/12/2085234/428-people-have-died-in-disasters-since-baisakhi-excluding-the-bhotekoshi-floods",
+          "pubDate": "Sun, 27 Dec 2026 04:40:20 +0000"
         }
       ]
     },
@@ -263,13 +256,8 @@
       "ok": true,
       "items": [
         {
-          "title": "Families claim remains of Bhotekoshi flood victims after DNA identification",
-          "link": "https://kathmandupost.com/national/2026/12/25/families-claim-remains-of-bhotekoshi-flood-victims-after-dna-identification",
-          "pubDate": ""
-        },
-        {
-          "title": "Gokarneshwar Municipality to build hostel for children orphaned by floods",
-          "link": "https://kathmandupost.com/national/2026/12/25/gokarneshwar-municipality-to-build-hostel-for-children-orphaned-by-floods",
+          "title": "Government inaction stalls $21.6 million flood grant to Nepal",
+          "link": "https://kathmandupost.com/national/2026/12/27/government-inaction-stalls-21-6-million-flood-grant-to-nepal",
           "pubDate": ""
         }
       ]
@@ -305,6 +293,11 @@
           "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT"
         },
         {
+          "title": "Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUldkSTl0Sm56S0o0elBPeUZsRmZra1NWM1JWSnlNZ1NIemlLLVdVazlYbTBtZzFMeWVmazYzSktyZlFpVnVQUHdFblFha1hiZHU2d2FmWVM1VU9ocnhhOUdDeHVSOERWRmVOanFKWnRQRWlWeVgzZ19ET0YybUx1UWJqV29OYklsTTd0WQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 20:14:44 GMT"
+        },
+        {
           "title": "Nepal Telecom suffers Rs 88.51 million in damages from August 26 flood - myRepublica",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYVJfOTVQZFp6Z195aW9WZmtZcGdDc3ZwcGh2cUFvVTZwTWIxVTlvRFJsSmJIbzJzdVVfMmhCc0gwazYxby1ocXlyaDhxeXo4UUdXQk1sTFB4RnNnUks1LXdSMFY1S3MtcXU3VDlKcmk3UEVWdDZxeXZwRXdJYWUwdTlHeVFmak9iWThkLVpVVHRtLWsyYVpGd05yeVpiX0Ricm1Bc0NOQmR6ZEJFTVFHR2NHVEg5dUFtak9kMFJTaDUtZw?oc=5",
           "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
@@ -313,6 +306,11 @@
           "title": "Bhotekoshi floods expose gaps in Nepal’s emergency communications - The Kathmandu Post",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1h4Y2ppQ2x1Z1lUbmVOMUVJZC1xOTlLWGJQWUdma1dtMU9TYTJfYVB2UmgxcTg4MVYtaTAtRzRBazdSeUZNeDk1M1VZWWEtb3psQldDb2cyUXRKdEp2UVBCMFlxTkFPZ2Rha2ZsVVctaGdJaHBUZlFhaXg3NHR2WGFwWVdGRWZsTlFPb3k2UkVVTm1yRl94U2ZSMTlMU1FVN3pfUlRTN2RMMUdweTM4UQ?oc=5",
           "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm1RZjVyN3FucklXaTg0MHRUS29kUmJ5d1VmTGZxaGNuRm93SVZhcmRNNVJwc0t0XzQ0N2dmeGFIT19GUXFsNkdRNllwTmw1enIwOFZ1TjdwZ2VBOVllaUtwZUZjWGFfNDNsME5MMldxdURmOTI4OTJPWFNVc3k3TzdmMUtFLVZMd0s0VWdfMVFXTjJ6dS1tWU5UR2g2amtIbWo2VF9XWm1SdURhb25ZbXR2OE9zd0c1X1pqbnBiQQ?oc=5",
+          "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
         },
         {
           "title": "Mobile services restored in flood-affected areas - The Rising Nepal",
@@ -325,29 +323,19 @@
           "pubDate": "Wed, 26 Aug 2026 06:16:07 GMT"
         },
         {
-          "title": "Nepal Telecom Offers Free Voice, Data Until Further Notice for Rasuwa Flood-Hit Areas - NepaliTelecom",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZzdCMnMyX1NRV1VHUjRZNG52T3JzVVE5aUVSQ2FMcVpTaVRRX2xNVmxRV0xodU9iejl1MzUzVjhZTlR3THhEYk5aZ0pmZjVERG10Zk5LTnRwVUhEYk5ENmhnbXlYeHEzWFJwVlFnaWxVeUJyRnZiOGUwblgxb1BVajNCcElMNU1DX3c5QnpjWjlqdzFwVnZYMHdINXZPZnFxTUlGRVVSZXdOYkktMm1kaWJ2X2FuT01sZWduVXlvT2g?oc=5",
-          "pubDate": "Sun, 30 Aug 2026 07:00:00 GMT"
+          "title": "Nepal Telecom restores two-thirds of FTTH lines affected by Bhotekoshi flood - TechPana",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGVqOHlXZURYODYzTU4tQmViODNpUm1GOVA5MV90S2diLUd2SDVTUVpHRi1QZjE1QU0tUk05Zno2TnNHZzJ3aTlmV3U0NnhkeGk3UHFpUmREUzVQWC0zNkF3OWQ5Vl9mV1F1eUJkbVVINnoyNGVNT2QzNnlRcHhFcXNOeWhzQ2hSa3dyX3RNdWRFUQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 22:47:12 GMT"
         },
         {
-          "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm1RZjVyN3FucklXaTg0MHRUS29kUmJ5d1VmTGZxaGNuRm93SVZhcmRNNVJwc0t0XzQ0N2dmeGFIT19GUXFsNkdRNllwTmw1enIwOFZ1TjdwZ2VBOVllaUtwZUZjWGFfNDNsME5MMldxdURmOTI4OTJPWFNVc3k3TzdmMUtFLVZMd0s0VWdfMVFXTjJ6dS1tWU5UR2g2amtIbWo2VF9XWm1SdURhb25ZbXR2OE9zd0c1X1pqbnBiQQ?oc=5",
-          "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
+          "title": "Nepal Telecom’s damaged fibre network restored in Rasuwagadhi, Betrawati - Nepalnews.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVzlXVmlwUnF5VEh2TTl4OUdwREZMOEFUTk9pRmx6a2ZxZ3I5Q2N5Wkd2LXFNREZnUGZsUlE3dnNsckpKdGJVVFVFOTJMcmp3U1JtMFg3X2lySUlWbW9iRFplckdhUDZhbi1tWjFrV25rSEpGRVExWmdSZGR3a1hJWGJldVBBUEQxUGo0UXVOQjZJYzJzbnZQODAtbDYyampiUGRORktqSmItdzJ4NDJvNkdBUnd6V2YwbnFGeXhWTQ?oc=5",
+          "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
         },
         {
-          "title": "87 telecom towers disrupted in Rasuwa, Nuwakot and Dhading after flood - OnlineKhabar English News",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tUTIxNEpwTF9VRmctbjdyS1I0SzBCNjZnMmNiNFhlMHo3T3dUUFVVNUhLenhWTUZIcXNfdkd0NEVid2pHRlE5T1FITVdrWURDYVZ5UGhYdmNBWk01VERpSlJFNTktVHRhYUR4cmtsc01RVTJjTnZ3cQ?oc=5",
-          "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUldkSTl0Sm56S0o0elBPeUZsRmZra1NWM1JWSnlNZ1NIemlLLVdVazlYbTBtZzFMeWVmazYzSktyZlFpVnVQUHdFblFha1hiZHU2d2FmWVM1VU9ocnhhOUdDeHVSOERWRmVOanFKWnRQRWlWeVgzZ19ET0YybUx1UWJqV29OYklsTTd0WQ?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 20:14:44 GMT"
-        },
-        {
-          "title": "Nepal Telecom restores services at 80 of 120 flood-affected sites - Nepalnews.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbVBaY1lnQUFYcThETFBudVh1Q3piVjBnQm84c2FiSzd6UGoxYWx3M0lob2ZmN2N3ZVFyaFF0SzBuQWM4R2ZqYTY1dUZjTWQtb241U1Rld29mdEM3YTdzZGJOMGJCN29UYWpETUh4Wk1BVG1DNTJ4cmw3MzloaVlPRnJYeU1OalI5Y0hDM1pXQndibVFjd2RNUU9fMGxKTnNpcW9iSWVvbjltRWlIRS1BTWgzYTVWNVZT?oc=5",
-          "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
+          "title": "Nepal Telecom provides over 180.2 million rupees in relief and support to Bhotekoshi flood victims. - TechPana",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb1IxQ3JWVkF2Tk9nTTZWY3ppcEJ2MWJvLVQ0RDU5RHU3TnhiN3dRSzFIdkRCeFd4SkNPa2h1VjlTcGtMMFN5YUFqQWhWTVVmandZaDJfaVgwdGNoRnJnOXR2Q2FOUzd1cWV4MVJ0dXBsaE8tRloteklUSUg2dTh2cU9iTE1PNWhxWjhNQ1dWcGRrajEzU1VybmpBT29qWk9adFE?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 22:47:48 GMT"
         }
       ]
     }
