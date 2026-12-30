@@ -1,4 +1,4 @@
-# Restoration draft — 2026-12-29T14:04 NPT
+# Restoration draft — 2026-12-30T13:38 NPT
 
 Machine fetch only. **Do not copy into `snapshot.json` without a named public source.**
 
@@ -11,13 +11,13 @@ Machine fetch only. **Do not copy into `snapshot.json` without a named public so
 - Prefix: `202.70.64.0/19`
 - Upstreams (left): AS23764, AS6453, AS9498
 - Customers (right): AS131341, AS136794, AS139022, AS142008, AS14789, AS45353, AS58456
-- Path observations: north 120 · south 227 · other 0
-- Latest path confirm: 2026-12-29T08:19:44.190000 UTC
+- Path observations: north 125 · south 226 · other 0
+- Latest path confirm: 2026-12-30T07:53:52.870000 UTC
 
 Distinct AS paths (prepending stripped, top 16):
 
+- `AS23764 → AS23752` ×8 (north)
 - `AS8218 → AS23764 → AS23752` ×6 (north)
-- `AS23764 → AS23752` ×6 (north)
 - `AS24482 → AS9498 → AS23752` ×6 (south)
 - `AS6461 → AS9498 → AS23752` ×5 (south)
 - `AS24482 → AS23764 → AS23752` ×5 (north)
@@ -31,7 +31,7 @@ Distinct AS paths (prepending stripped, top 16):
 - `AS3214 → AS9498 → AS23752` ×3 (south)
 - `AS49544 → AS23764 → AS23752` ×3 (north)
 - `AS34019 → AS3303 → AS6453 → AS23752` ×3 (south)
-- `AS9498 → AS23752` ×3 (south)
+- `AS48362 → AS9498 → AS23752` ×3 (south)
 
 ## News headlines (publisher RSS; Google News is optional and often blocked from Actions)
 
@@ -39,16 +39,19 @@ Distinct AS paths (prepending stripped, top 16):
 No items.
 
 ### onlinekhabar-ne (ne)
-- [उपकुलपति नियुक्तिमा आर्थिक लेनदेनको प्रस्ताव आएको सिंहलाई नियन्त्रणमा राख्नु आपत्तिजनक : बर्तौला](https://www.onlinekhabar.com/2026/12/2086745/it-is-objectionable-to-keep-singh-under-control-when-financial-transactions-were-proposed-in-the-appointment-of-vice-chancellor-bartaula) — Tue, 29 Dec 2026 07:12:58 +0000
+- [घोषणा नमुना दूरसञ्चार जिल्ला, तर छैन भरपर्दो नेटवर्क](https://www.onlinekhabar.com/2026/12/2087331/model-telecommunications-district-declared-but-no-reliable-network) — Wed, 30 Dec 2026 06:19:15 +0000
+- [गेटाका उपकुलपति डा. जोशीले दिए राजीनामा](https://www.onlinekhabar.com/2026/12/2087301/geta-vice-chancellor-dr-joshi-resigns) — Wed, 30 Dec 2026 05:23:55 +0000
 
 ### rising-nepal (en)
 No items.
 
 ### kathmandu-post (en)
-- [Police question former vice-chancellor and man accused of seeking Rs50m bribe](https://kathmandupost.com/national/2026/12/29/police-question-former-vice-chancellor-over-rs50m-bribery-allegation) — 
+- [Vice-chancellor resigns after government agreement with Dr Govinda KC](https://kathmandupost.com/national/2026/12/30/vice-chancellor-resigns-after-government-agreement-with-dr-govinda-kc) — 
 
 ### ratopati (ne)
-No items.
+- [भोटेकोशी बाढीले भत्काएका दुई पुल निर्माणका लागि ठेक्का आह्वान](https://www.ratopati.com/story/615152/tenders-invited-for-construction-of-two-bridges-destroyed-by-bhotekoshi-floods) — Wed, 30 Dec 2026 07:33:54 +0000
+- [भोटेकोशी बाढीको तथ्याङ्कमा एकरूपता नहुँदा पुनर्निर्माण अन्योलमा :  प्रमुख सचिव भट्टराई](https://www.ratopati.com/story/615149/reconstruction-in-confusion-due-to-lack-of-uniformity-in-bhotekoshi-flood-data-chief-secretary-bhattarai) — Wed, 30 Dec 2026 07:12:47 +0000
+- [भोटेकोशी बाढी पीडितलाई राहत लिन आग्रह](https://www.ratopati.com/story/615135/bhotekoshi-flood-victims-urged-to-seek-relief) — Wed, 30 Dec 2026 06:26:00 +0000
 
 ### gnews-en (en)
 - [Nepal Telecom suffers over NPR 88 million in infrastructure damage in Bhotekoshi floods - ET Telecom](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTUNIYUV2RGFPSEVnSWJSQVZZNmxyWHluaDhsSVZRZmY4SllfbWJ2Uy1WVlpKbjhFTXRuVlFYY1RjeldnMmFWc0NfQ0xTQ0k4THlZRjZ2b29iajlKTmNnVTVuN29ta2czWkNqSFpHUzVBN1JsVWtnR1RiWFBTN3RlbVcyaS1MY1EtRDUzNWt2RUxqNmt4RnpSeDlIeFdXYnhBSjEyWFZoSlBTWEt5VmFWMHFEbHA2T1NjU1BGcVlyV3A0QnREelg2aXkybWQ1eWdIOHNESE1neWxaa0xCYTlKZGhNYldNcHowY2NIetIB8gFBVV95cUxOaFZmM01JN1E4Mm8zaUhlUG9XSlNyT1VpQkkzWm9QRVd4cXV0WTJpNE1sd1FpeTNDQV9tUFI2SENGMVliSno1TF9RM0gwYTV6MV94NXhqbGZTRFZRLWpETDVMNkg4QW9FQWxtWWJZZ0hRZHBMZU0yTGJrRlpzUnBMejBIQ2o4QVIzQmV0U3NqN1NpeTFNcW1qeEtBQTlkYmZNN1pMakRHdDVXNUdLQkNkQVltcFk4b1U5LTJVLW55cUZLYUxybnk3cVRnTHZBR2pjTkhmYmRYZDM3cTZLS0d5U2lnOWxXRW9UVjA1RTJEREtsdw?oc=5) — Fri, 02 Oct 2026 07:00:00 GMT

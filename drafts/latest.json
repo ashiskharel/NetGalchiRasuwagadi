@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-29T14:04",
-  "fetched_utc": "2026-12-29T08:19:45.680Z",
+  "fetched_npt": "2026-12-30T13:38",
+  "fetched_utc": "2026-12-30T07:53:57.125Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -59,21 +59,21 @@
       ]
     },
     "paths": {
-      "north": 120,
-      "south": 227,
+      "north": 125,
+      "south": 226,
       "other": 0,
       "unique": [
         {
           "hops": [
-            8218,
             23764,
             23752
           ],
-          "n": 6,
+          "n": 8,
           "klass": "north"
         },
         {
           "hops": [
+            8218,
             23764,
             23752
           ],
@@ -201,6 +201,7 @@
         },
         {
           "hops": [
+            48362,
             9498,
             23752
           ],
@@ -210,7 +211,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-29T08:19:44.190000"
+    "latestPathTime": "2026-12-30T07:53:52.870000"
   },
   "news": [
     {
@@ -229,9 +230,14 @@
       "ok": true,
       "items": [
         {
-          "title": "उपकुलपति नियुक्तिमा आर्थिक लेनदेनको प्रस्ताव आएको सिंहलाई नियन्त्रणमा राख्नु आपत्तिजनक : बर्तौला",
-          "link": "https://www.onlinekhabar.com/2026/12/2086745/it-is-objectionable-to-keep-singh-under-control-when-financial-transactions-were-proposed-in-the-appointment-of-vice-chancellor-bartaula",
-          "pubDate": "Tue, 29 Dec 2026 07:12:58 +0000"
+          "title": "घोषणा नमुना दूरसञ्चार जिल्ला, तर छैन भरपर्दो नेटवर्क",
+          "link": "https://www.onlinekhabar.com/2026/12/2087331/model-telecommunications-district-declared-but-no-reliable-network",
+          "pubDate": "Wed, 30 Dec 2026 06:19:15 +0000"
+        },
+        {
+          "title": "गेटाका उपकुलपति डा. जोशीले दिए राजीनामा",
+          "link": "https://www.onlinekhabar.com/2026/12/2087301/geta-vice-chancellor-dr-joshi-resigns",
+          "pubDate": "Wed, 30 Dec 2026 05:23:55 +0000"
         }
       ]
     },
@@ -251,8 +257,8 @@
       "ok": true,
       "items": [
         {
-          "title": "Police question former vice-chancellor and man accused of seeking Rs50m bribe",
-          "link": "https://kathmandupost.com/national/2026/12/29/police-question-former-vice-chancellor-over-rs50m-bribery-allegation",
+          "title": "Vice-chancellor resigns after government agreement with Dr Govinda KC",
+          "link": "https://kathmandupost.com/national/2026/12/30/vice-chancellor-resigns-after-government-agreement-with-dr-govinda-kc",
           "pubDate": ""
         }
       ]
@@ -263,7 +269,23 @@
       "url": "https://www.ratopati.com/feed",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "भोटेकोशी बाढीले भत्काएका दुई पुल निर्माणका लागि ठेक्का आह्वान",
+          "link": "https://www.ratopati.com/story/615152/tenders-invited-for-construction-of-two-bridges-destroyed-by-bhotekoshi-floods",
+          "pubDate": "Wed, 30 Dec 2026 07:33:54 +0000"
+        },
+        {
+          "title": "भोटेकोशी बाढीको तथ्याङ्कमा एकरूपता नहुँदा पुनर्निर्माण अन्योलमा :  प्रमुख सचिव भट्टराई",
+          "link": "https://www.ratopati.com/story/615149/reconstruction-in-confusion-due-to-lack-of-uniformity-in-bhotekoshi-flood-data-chief-secretary-bhattarai",
+          "pubDate": "Wed, 30 Dec 2026 07:12:47 +0000"
+        },
+        {
+          "title": "भोटेकोशी बाढी पीडितलाई राहत लिन आग्रह",
+          "link": "https://www.ratopati.com/story/615135/bhotekoshi-flood-victims-urged-to-seek-relief",
+          "pubDate": "Wed, 30 Dec 2026 06:26:00 +0000"
+        }
+      ]
     },
     {
       "id": "gnews-en",
