@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-30T13:38",
-  "fetched_utc": "2026-12-30T07:53:57.125Z",
+  "fetched_npt": "2026-12-31T13:41",
+  "fetched_utc": "2026-12-31T07:56:56.149Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -59,8 +59,8 @@
       ]
     },
     "paths": {
-      "north": 125,
-      "south": 226,
+      "north": 129,
+      "south": 221,
       "other": 0,
       "unique": [
         {
@@ -211,7 +211,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-30T07:53:52.870000"
+    "latestPathTime": "2026-12-31T07:56:54.050000"
   },
   "news": [
     {
@@ -228,18 +228,7 @@
       "url": "https://www.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "घोषणा नमुना दूरसञ्चार जिल्ला, तर छैन भरपर्दो नेटवर्क",
-          "link": "https://www.onlinekhabar.com/2026/12/2087331/model-telecommunications-district-declared-but-no-reliable-network",
-          "pubDate": "Wed, 30 Dec 2026 06:19:15 +0000"
-        },
-        {
-          "title": "गेटाका उपकुलपति डा. जोशीले दिए राजीनामा",
-          "link": "https://www.onlinekhabar.com/2026/12/2087301/geta-vice-chancellor-dr-joshi-resigns",
-          "pubDate": "Wed, 30 Dec 2026 05:23:55 +0000"
-        }
-      ]
+      "items": []
     },
     {
       "id": "rising-nepal",
@@ -257,8 +246,8 @@
       "ok": true,
       "items": [
         {
-          "title": "Vice-chancellor resigns after government agreement with Dr Govinda KC",
-          "link": "https://kathmandupost.com/national/2026/12/30/vice-chancellor-resigns-after-government-agreement-with-dr-govinda-kc",
+          "title": "Four months on, experts still divided over name and cause of Bhotekoshi disaster",
+          "link": "https://kathmandupost.com/national/2026/12/30/four-months-on-experts-still-divided-over-name-and-cause-of-bhotekoshi-disaster",
           "pubDate": ""
         }
       ]
@@ -271,19 +260,9 @@
       "ok": true,
       "items": [
         {
-          "title": "भोटेकोशी बाढीले भत्काएका दुई पुल निर्माणका लागि ठेक्का आह्वान",
-          "link": "https://www.ratopati.com/story/615152/tenders-invited-for-construction-of-two-bridges-destroyed-by-bhotekoshi-floods",
-          "pubDate": "Wed, 30 Dec 2026 07:33:54 +0000"
-        },
-        {
-          "title": "भोटेकोशी बाढीको तथ्याङ्कमा एकरूपता नहुँदा पुनर्निर्माण अन्योलमा :  प्रमुख सचिव भट्टराई",
-          "link": "https://www.ratopati.com/story/615149/reconstruction-in-confusion-due-to-lack-of-uniformity-in-bhotekoshi-flood-data-chief-secretary-bhattarai",
-          "pubDate": "Wed, 30 Dec 2026 07:12:47 +0000"
-        },
-        {
-          "title": "भोटेकोशी बाढी पीडितलाई राहत लिन आग्रह",
-          "link": "https://www.ratopati.com/story/615135/bhotekoshi-flood-victims-urged-to-seek-relief",
-          "pubDate": "Wed, 30 Dec 2026 06:26:00 +0000"
+          "title": "दुर्गा प्रसाईंले भोटेकोशी बाढी पीडितका २० घर निर्माण गरिदिने",
+          "link": "https://www.ratopati.com/story/615381/durga-prasai-to-build-20-houses-for-bhotekoshi-flood-victims",
+          "pubDate": "Thu, 31 Dec 2026 06:53:27 +0000"
         }
       ]
     },
@@ -342,7 +321,7 @@
         {
           "title": "Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUldkSTl0Sm56S0o0elBPeUZsRmZra1NWM1JWSnlNZ1NIemlLLVdVazlYbTBtZzFMeWVmazYzSktyZlFpVnVQUHdFblFha1hiZHU2d2FmWVM1VU9ocnhhOUdDeHVSOERWRmVOanFKWnRQRWlWeVgzZ19ET0YybUx1UWJqV29OYklsTTd0WQ?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 20:14:44 GMT"
+          "pubDate": "Sat, 19 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
@@ -352,7 +331,7 @@
         {
           "title": "NTC launches 2G service in Chandanbari, Rasuwa for pilgrims heading to Gosaikunda - TechPana",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02dmxzZTVuWVhxcFREMndGU0t2OXc5NmhoMm5BWDhTR1BwWHVLWGFPZEdWY2RtVWFER0dNTlBZVThQX1ZBR0tGeEh5YWNOLUNaYTlUTUVjTnpVQ3Y2SGpWaWJwTDhfYjA3N1pGS29kdHVwaHNGUjRYMDdR?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 12:54:42 GMT"
+          "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT"
         }
       ]
     }
