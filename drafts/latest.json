@@ -1,6 +1,6 @@
 {
-  "fetched_npt": "2026-12-31T13:41",
-  "fetched_utc": "2026-12-31T07:56:56.149Z",
+  "fetched_npt": "2027-01-01T14:02",
+  "fetched_utc": "2027-01-01T08:17:10.964Z",
   "notice": "Draft only. Never auto-applied to status chips.",
   "published_chips": [
     {
@@ -59,8 +59,8 @@
       ]
     },
     "paths": {
-      "north": 129,
-      "south": 221,
+      "north": 127,
+      "south": 223,
       "other": 0,
       "unique": [
         {
@@ -211,7 +211,7 @@
       ]
     },
     "prefix": "202.70.64.0/19",
-    "latestPathTime": "2026-12-31T07:56:54.050000"
+    "latestPathTime": "2027-01-01T08:17:07.050000"
   },
   "news": [
     {
@@ -220,7 +220,13 @@
       "url": "https://english.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "US diplomat urges urgency in search for Americans missing in August floods",
+          "link": "https://english.onlinekhabar.com/us-diplomat-urges-urgency.html",
+          "pubDate": "Fri, 01 Jan 2027 07:37:38 +0000"
+        }
+      ]
     },
     {
       "id": "onlinekhabar-ne",
@@ -228,7 +234,23 @@
       "url": "https://www.onlinekhabar.com/feed",
       "filter": true,
       "ok": true,
-      "items": []
+      "items": [
+        {
+          "title": "स्वास्थ्य विज्ञान प्रतिष्ठानको कुलपति र सभाको अध्यक्ष स्वास्थ्य मन्त्रीलाई बनाऔं : सभापति शेरचन",
+          "link": "https://www.onlinekhabar.com/2027/01/2088807/lets-make-the-health-minister-the-chancellor-of-the-academy-of-health-sciences-and-the-speaker-of-the-assembly-chairman-sherchan",
+          "pubDate": "Fri, 01 Jan 2027 07:51:49 +0000"
+        },
+        {
+          "title": "रामराजाप्रसाद स्वास्थ्य विज्ञान प्रतिष्ठानको कुलपति स्वास्थ्य मन्त्रीलाई बनाउन मन्त्रालय सहमत",
+          "link": "https://www.onlinekhabar.com/2027/01/2088803/ministry-agrees-to-make-health-minister-the-chancellor-of-ramraja-prasad-academy-of-health-sciences",
+          "pubDate": "Fri, 01 Jan 2027 07:45:38 +0000"
+        },
+        {
+          "title": "भूकम्पले खुट्टा खोस्यो, बाढीले परिवार र सहारा : १२ वर्षीया सञ्जुमायाको उपचारमा राज्य बेखबर",
+          "link": "https://www.onlinekhabar.com/2027/01/2088675/earthquake-took-away-legs-flood-took-away-family-and-support-state-indifferent-to-12-year-old-sanjumayas-treatment",
+          "pubDate": "Fri, 01 Jan 2027 04:37:58 +0000"
+        }
+      ]
     },
     {
       "id": "rising-nepal",
@@ -244,13 +266,7 @@
       "url": "https://kathmandupost.com/rss",
       "filter": true,
       "ok": true,
-      "items": [
-        {
-          "title": "Four months on, experts still divided over name and cause of Bhotekoshi disaster",
-          "link": "https://kathmandupost.com/national/2026/12/30/four-months-on-experts-still-divided-over-name-and-cause-of-bhotekoshi-disaster",
-          "pubDate": ""
-        }
-      ]
+      "items": []
     },
     {
       "id": "ratopati",
@@ -260,9 +276,19 @@
       "ok": true,
       "items": [
         {
-          "title": "दुर्गा प्रसाईंले भोटेकोशी बाढी पीडितका २० घर निर्माण गरिदिने",
-          "link": "https://www.ratopati.com/story/615381/durga-prasai-to-build-20-houses-for-bhotekoshi-flood-victims",
-          "pubDate": "Thu, 31 Dec 2026 06:53:27 +0000"
+          "title": "बाढी र भूकम्पको पुनर्निर्माण : स्रोत जुटाउन मार्च महिनाभित्रै लगानी सम्मेलन हुने",
+          "link": "https://www.ratopati.com/story/615623/flood-and-earthquake-reconstruction-investment-conference-to-be-held-within-march-to-raise-resources",
+          "pubDate": "Fri, 01 Jan 2027 08:04:39 +0000"
+        },
+        {
+          "title": "स्वास्थ्य विज्ञान प्रतिष्ठानको कुलपति स्वास्थ्य मन्त्रीलाई बनाउन मन्त्रालय सहमत",
+          "link": "https://www.ratopati.com/story/615614/ministry-agrees-to-make-health-minister-the-chancellor-of-health-sciences-academy",
+          "pubDate": "Fri, 01 Jan 2027 07:29:30 +0000"
+        },
+        {
+          "title": "स्वास्थ्य विज्ञान प्रतिष्ठानको कुलपति र सभाको अध्यक्ष स्वास्थ्य मन्त्रीलाई बनाऔँ : सभापति शेरचन",
+          "link": "https://www.ratopati.com/story/615611/lets-make-the-health-minister-the-chancellor-of-the-academy-of-health-sciences-and-the-speaker-of-the-assembly-chairman-sherchan",
+          "pubDate": "Fri, 01 Jan 2027 07:27:11 +0000"
         }
       ]
     },
@@ -279,9 +305,14 @@
           "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT"
         },
         {
+          "title": "Nepal Telecom’s damaged fibre network restored in Rasuwagadhi, Betrawati - radionepalonline.com",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Na01wQlBFUDlHNVE0SmRYTUEwdldOU3Vmc1MtdXB1eVpqWnN5aGV2YW5maGY4T3V6MFhIYkhTeTdpLWFENkdKMmV4SFh5N3FtOUJNSmQ1bmtZekEyZjlYbmowZlA?oc=5",
+          "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT"
+        },
+        {
           "title": "Nepal Telecom's 2G mobile service reaches Gosaikunda in Rasuwa - TechPana",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5taENrYlhpTkRfdWYtcXc3dzYxc1RUa1Vwa2hOeXFkUFNrUUk3TmxOZktaRGJYMzZrTFUwdXFNY0FleDUwSURaQlpOT1lrZlRpRE1jZkpOMWZjU2dCZ0NHQWxiOHNuUDZjWERlbg?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 17:18:56 GMT"
+          "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "Nepal Telecom reports NPR 88 million in infrastructure damage following Bhotekoshi floods - Telecompaper",
@@ -304,11 +335,6 @@
           "pubDate": "Wed, 26 Aug 2026 06:16:07 GMT"
         },
         {
-          "title": "Mobile services restored in flood-affected areas - The Rising Nepal",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13ckNCOGRZdmJ4a0NVakxoQVhULUVvelN6S1lBZDd4MWpRSGhscHIxSDZ6RE51dnZpUC1DeThMSWx3X2tWajh4ZGlUWHB1cm5h?oc=5",
-          "pubDate": "Sat, 29 Aug 2026 00:40:00 GMT"
-        },
-        {
           "title": "Nepal Telecom’s relief and telecom services in Bhotekoshi flood-hit areas - NepaliTelecom",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRk0xdUU0QUItb2I3UnB3MHBTLXBiaThhOUZuOHlIU0JXVU8tV0xDZmpuT1FGT3M0MVJMOUFuekZkTTRVMk10VzlrTlQ3eGtvcDJvd2lfU2h0MUtKUDFvRVZDeGFDSklFWmVEekxSZkpBUFFKODJteDh6V3JBcUdGYlFFdFZKb25wOUZyNUNzZDAwVHV5UEtRT3U1V2FBTTFRUUVCY244Qm1VMXZIOVF3X3ZSWEZOZw?oc=5",
           "pubDate": "Mon, 21 Sep 2026 07:00:00 GMT"
@@ -319,6 +345,11 @@
           "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
         },
         {
+          "title": "Mobile services restored in flood-affected areas - The Rising Nepal",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13ckNCOGRZdmJ4a0NVakxoQVhULUVvelN6S1lBZDd4MWpRSGhscHIxSDZ6RE51dnZpUC1DeThMSWx3X2tWajh4ZGlUWHB1cm5h?oc=5",
+          "pubDate": "Sat, 29 Aug 2026 00:40:00 GMT"
+        },
+        {
           "title": "Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUldkSTl0Sm56S0o0elBPeUZsRmZra1NWM1JWSnlNZ1NIemlLLVdVazlYbTBtZzFMeWVmazYzSktyZlFpVnVQUHdFblFha1hiZHU2d2FmWVM1VU9ocnhhOUdDeHVSOERWRmVOanFKWnRQRWlWeVgzZ19ET0YybUx1UWJqV29OYklsTTd0WQ?oc=5",
           "pubDate": "Sat, 19 Dec 2026 08:00:00 GMT"
@@ -327,11 +358,6 @@
           "title": "Nepal Telecom restores mobile, internet services across flood-hit areas - Nepalnews.com",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcm1RZjVyN3FucklXaTg0MHRUS29kUmJ5d1VmTGZxaGNuRm93SVZhcmRNNVJwc0t0XzQ0N2dmeGFIT19GUXFsNkdRNllwTmw1enIwOFZ1TjdwZ2VBOVllaUtwZUZjWGFfNDNsME5MMldxdURmOTI4OTJPWFNVc3k3TzdmMUtFLVZMd0s0VWdfMVFXTjJ6dS1tWU5UR2g2amtIbWo2VF9XWm1SdURhb25ZbXR2OE9zd0c1X1pqbnBiQQ?oc=5",
           "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "NTC launches 2G service in Chandanbari, Rasuwa for pilgrims heading to Gosaikunda - TechPana",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02dmxzZTVuWVhxcFREMndGU0t2OXc5NmhoMm5BWDhTR1BwWHVLWGFPZEdWY2RtVWFER0dNTlBZVThQX1ZBR0tGeEh5YWNOLUNaYTlUTUVjTnpVQ3Y2SGpWaWJwTDhfYjA3N1pGS29kdHVwaHNGUjRYMDdR?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT"
         }
       ]
     }
